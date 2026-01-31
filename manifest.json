@@ -2,7 +2,7 @@
   "id": "openclaw-setup-guide",
   "title": "Setting Up OpenClaw Safely",
   "description": "<p>Your complete guide to installing, configuring, and running OpenClaw — the open-source AI agent that lives on your machine and talks to you through WhatsApp, Telegram, Discord, and more.</p><p>This hands-on course walks you through every step: from first install to your first working agent. Every config example uses <strong>real OpenClaw settings</strong> you can copy and paste.</p><p><strong>What you'll learn:</strong> Architecture and how it works, installation on any platform, model provider setup, connecting chat channels, shaping your agent's personality with workspace files, essential tools, and building a useful agent from scratch.</p>",
-  "coverImage": "cover.svg",
+  "coverImage": "assets/cover.jpg",
   "estimatedDuration": "3-5 hours",
   "modules": [
     {
