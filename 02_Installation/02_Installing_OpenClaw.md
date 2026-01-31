@@ -47,7 +47,6 @@ curl -fsSL https://openclaw.bot/install.sh | bash
 ### What Happens During Installation
 
 ```mermaid
-%%{init: {'theme': 'dark'}}%%
 sequenceDiagram
     participant You
     participant Script as Installer Script

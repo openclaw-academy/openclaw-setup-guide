@@ -20,7 +20,6 @@ browser action="act" request={kind:"click", ref:"e12"} → Click element
 ### Automation Workflow
 
 ```mermaid
-%%{init: {'theme': 'dark'}}%%
 flowchart LR
     A["Open URL"] --> B["Snapshot<br/>(get refs)"]
     B --> C["Act<br/>(click/type)"]

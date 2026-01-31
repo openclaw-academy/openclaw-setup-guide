@@ -90,7 +90,6 @@ APIs fail. Set up fallback models so your agent keeps working:
 ```
 
 ```mermaid
-%%{init: {'theme': 'dark'}}%%
 flowchart LR
     A["Request"] --> B["Claude Sonnet 4.5"]
     B -->|"❌ API error"| C["GPT-5.2"]

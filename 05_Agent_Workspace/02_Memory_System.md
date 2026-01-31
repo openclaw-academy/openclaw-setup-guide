@@ -71,7 +71,6 @@ The agent should write to memory when:
 When a session nears compaction (running out of context space), OpenClaw triggers a **silent memory flush**:
 
 ```mermaid
-%%{init: {'theme': 'dark'}}%%
 flowchart LR
     A["Session growing"] --> B{"Near compaction<br/>limit?"}
     B -->|Yes| C["Silent flush prompt"]

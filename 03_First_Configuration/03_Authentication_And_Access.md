@@ -22,7 +22,6 @@ The Gateway requires authentication for all WebSocket connections. This is confi
 ### How Token Auth Works
 
 ```mermaid
-%%{init: {'theme': 'dark'}}%%
 sequenceDiagram
     participant C as Client
     participant G as Gateway

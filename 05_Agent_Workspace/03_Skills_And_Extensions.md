@@ -7,7 +7,6 @@ Skills extend your agent's capabilities. They're markdown files with instruction
 Skills are loaded from three locations (workspace wins on name conflict):
 
 ```mermaid
-%%{init: {'theme': 'dark'}}%%
 flowchart LR
     A["🎁 Bundled<br/>Shipped with install"] --> D["Skill Loader"]
     B["📦 Managed<br/>~/.openclaw/skills/"] --> D

@@ -11,7 +11,6 @@ Now that you know *what* OpenClaw is, let's understand *how* it works under the 
 OpenClaw uses a **hub-and-spoke** model with the Gateway at the center:
 
 ```mermaid
-%%{init: {'theme': 'dark'}}%%
 graph TB
     subgraph External [External World]
         WA[WhatsApp Web]
@@ -119,7 +118,6 @@ openclaw gateway --port 18789 --verbose
 ### Gateway lifecycle
 
 ```mermaid
-%%{init: {'theme': 'dark'}}%%
 stateDiagram-v2
     [*] --> Starting
     Starting --> LoadConfig: Read openclaw.json
@@ -174,7 +172,6 @@ Channels are **protocol adapters** that connect the Gateway to messaging platfor
 Each channel runs **one listener** inside the Gateway process:
 
 ```mermaid
-%%{init: {'theme': 'dark'}}%%
 sequenceDiagram
     participant Platform as WhatsApp/Telegram/Discord
     participant Listener as Channel Listener
@@ -273,7 +270,6 @@ Messages are routed to agents based on:
 3. **Fallback to main agent** (default)
 
 ```mermaid
-%%{init: {'theme': 'dark'}}%%
 flowchart TD
     MSG[Incoming Message]
     MSG --> CHK{Check routing rules}
@@ -355,7 +351,6 @@ Every time a message arrives, the agent:
 4. Processes the message with this context
 
 ```mermaid
-%%{init: {'theme': 'dark'}}%%
 sequenceDiagram
     participant Gateway
     participant Agent
@@ -410,7 +405,6 @@ agent:support:discord:dm:987654321
 ### Session lifecycle
 
 ```mermaid
-%%{init: {'theme': 'dark'}}%%
 stateDiagram-v2
     [*] --> New: First message from chat
     New --> Active: Load workspace + history
@@ -462,7 +456,6 @@ Tools are **capabilities** the agent can invoke to interact with the world. They
 ### Tool execution flow
 
 ```mermaid
-%%{init: {'theme': 'dark'}}%%
 sequenceDiagram
     participant Model as AI Model
     participant Agent as Agent Runtime
@@ -492,7 +485,6 @@ sequenceDiagram
 Let's trace a message from your phone to the AI and back:
 
 ```mermaid
-%%{init: {'theme': 'dark'}}%%
 sequenceDiagram
     autonumber
     participant You
@@ -547,7 +539,6 @@ sequenceDiagram
 Understanding where settings come from helps with troubleshooting:
 
 ```mermaid
-%%{init: {'theme': 'dark'}}%%
 flowchart TD
     ENV[Environment Variables]
     JSON[~/.openclaw/openclaw.json]

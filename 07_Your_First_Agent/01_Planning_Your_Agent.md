@@ -21,7 +21,6 @@ Let's work through an example: a personal assistant agent.
 ### Design Decisions
 
 ```mermaid
-%%{init: {'theme': 'dark'}}%%
 flowchart TD
     A["Who uses it?"] --> B["Just me (single user)"]
     
@@ -145,7 +144,6 @@ Before building, check off:
 Your first version won't be perfect. Plan to iterate:
 
 ```mermaid
-%%{init: {'theme': 'dark'}}%%
 flowchart LR
     A["Build v1"] --> B["Use for a week"]
     B --> C["Note friction points"]

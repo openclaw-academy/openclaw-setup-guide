@@ -27,7 +27,6 @@ Plus community plugins for Mattermost, LINE, Matrix, Nostr, Twitch, Tlon, and Za
 When a message arrives, OpenClaw routes it through several layers:
 
 ```mermaid
-%%{init: {'theme': 'dark'}}%%
 flowchart TD
     A["📱 Incoming message"] --> B{"Channel auth?"}
     B -->|"❌ Not allowed"| C["Ignored"]

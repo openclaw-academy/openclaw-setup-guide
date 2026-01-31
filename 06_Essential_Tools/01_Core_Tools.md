@@ -5,7 +5,6 @@ OpenClaw comes with powerful built-in tools. Understanding what's available help
 ## Tool Categories
 
 ```mermaid
-%%{init: {'theme': 'dark'}}%%
 flowchart TD
     subgraph Core["Core Tools"]
         FS["📁 File System<br/>read, write, edit"]

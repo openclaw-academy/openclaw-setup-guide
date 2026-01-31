@@ -155,7 +155,6 @@ On each heartbeat:
 When a new session starts, OpenClaw injects workspace files into the agent's context in this order:
 
 ```mermaid
-%%{init: {'theme': 'dark'}}%%
 flowchart TD
     A["AGENTS.md"] --> B["SOUL.md"]
     B --> C["USER.md"]
