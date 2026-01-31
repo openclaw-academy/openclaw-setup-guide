@@ -27,6 +27,7 @@ Plus community plugins for Mattermost, LINE, Matrix, Nostr, Twitch, Tlon, and Za
 When a message arrives, OpenClaw routes it through several layers:
 
 ```mermaid
+%%{init: {'theme': 'dark'}}%%
 flowchart TD
     A["📱 Incoming message"] --> B{"Channel auth?"}
     B -->|"❌ Not allowed"| C["Ignored"]
@@ -59,7 +60,7 @@ flowchart TD
 
 With bindings, you can route different channels to different agents:
 
-```json5
+```json
 {
   agents: {
     list: [
@@ -80,7 +81,7 @@ This setup routes WhatsApp messages to your personal agent and Slack messages to
 
 Some settings apply across all channels unless overridden:
 
-```json5
+```json
 {
   channels: {
     defaults: {
@@ -94,7 +95,7 @@ Some settings apply across all channels unless overridden:
 
 Configure how the bot identifies its messages:
 
-```json5
+```json
 {
   messages: {
     responsePrefix: "auto",        // Prefix on all replies

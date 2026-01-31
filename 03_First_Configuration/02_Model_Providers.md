@@ -31,7 +31,7 @@ GEMINI_API_KEY=AIza...
 
 The primary model is what your agent uses for all conversations. Set it in config:
 
-```json5
+```json
 {
   agents: {
     defaults: {
@@ -49,7 +49,7 @@ The primary model is what your agent uses for all conversations. Set it in confi
 
 The `models` section defines which models are available and their aliases:
 
-```json5
+```json
 {
   agents: {
     defaults: {
@@ -73,7 +73,7 @@ The `models` section defines which models are available and their aliases:
 
 APIs fail. Set up fallback models so your agent keeps working:
 
-```json5
+```json
 {
   agents: {
     defaults: {
@@ -90,6 +90,7 @@ APIs fail. Set up fallback models so your agent keeps working:
 ```
 
 ```mermaid
+%%{init: {'theme': 'dark'}}%%
 flowchart LR
     A["Request"] --> B["Claude Sonnet 4.5"]
     B -->|"❌ API error"| C["GPT-5.2"]
@@ -108,7 +109,7 @@ flowchart LR
 
 ### Anthropic (Claude)
 
-```json5
+```json
 {
   agents: {
     defaults: {
@@ -126,7 +127,7 @@ Auth: Set `ANTHROPIC_API_KEY` or use `openclaw auth login anthropic` for OAuth.
 
 ### OpenAI (GPT)
 
-```json5
+```json
 {
   agents: {
     defaults: {
@@ -146,7 +147,7 @@ Auth: Set `OPENAI_API_KEY` or use `openclaw auth login openai`.
 
 OpenRouter gives you access to dozens of models through one API key:
 
-```json5
+```json
 {
   agents: {
     defaults: {
@@ -168,7 +169,7 @@ Auth: Set `OPENROUTER_API_KEY` in your environment.
 
 For local models (LM Studio, Ollama, etc.) or custom endpoints:
 
-```json5
+```json
 {
   models: {
     mode: "merge",
@@ -201,7 +202,7 @@ For local models (LM Studio, Ollama, etc.) or custom endpoints:
 
 By default, OpenClaw uses your primary model for image understanding. If your primary model doesn't support images, configure a dedicated image model:
 
-```json5
+```json
 {
   agents: {
     defaults: {
@@ -218,7 +219,7 @@ By default, OpenClaw uses your primary model for image understanding. If your pr
 
 Some models support "thinking" (extended reasoning). Configure the default:
 
-```json5
+```json
 {
   agents: {
     defaults: {
@@ -234,7 +235,7 @@ You can also toggle thinking per-session via `/reasoning on`, `/reasoning off`, 
 
 If you use sub-agents (background tasks), you can set a cheaper model for those:
 
-```json5
+```json
 {
   agents: {
     defaults: {

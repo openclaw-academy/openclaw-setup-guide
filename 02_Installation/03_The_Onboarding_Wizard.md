@@ -17,6 +17,7 @@ The `--install-daemon` flag also sets up OpenClaw as a background service (launc
 The wizard walks through these steps in order:
 
 ```mermaid
+%%{init: {'theme': 'dark'}}%%
 flowchart TD
     A["1️⃣ Gateway Mode<br/>Local or Remote?"] --> B["2️⃣ Authentication<br/>API keys or OAuth"]
     B --> C["3️⃣ Model Provider<br/>Anthropic, OpenAI, etc."]

@@ -7,6 +7,7 @@ Skills extend your agent's capabilities. They're markdown files with instruction
 Skills are loaded from three locations (workspace wins on name conflict):
 
 ```mermaid
+%%{init: {'theme': 'dark'}}%%
 flowchart LR
     A["🎁 Bundled<br/>Shipped with install"] --> D["Skill Loader"]
     B["📦 Managed<br/>~/.openclaw/skills/"] --> D
@@ -109,7 +110,7 @@ Instructions for the agent...
 
 Control which skills are loaded:
 
-```json5
+```json
 {
   skills: {
     // Only allow these bundled skills
@@ -159,7 +160,7 @@ openclaw plugins install @openclaw/mattermost
 
 Configure plugins in your config:
 
-```json5
+```json
 {
   plugins: {
     enabled: true,

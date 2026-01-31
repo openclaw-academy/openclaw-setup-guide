@@ -46,7 +46,7 @@ Features you didn't cover in this course:
 
 Run different agents for different contexts:
 
-```json5
+```json
 {
   agents: {
     list: [
@@ -67,7 +67,7 @@ Run different agents for different contexts:
 
 When others use your agent:
 
-```json5
+```json
 {
   agents: {
     defaults: {
@@ -85,7 +85,7 @@ When others use your agent:
 
 Get morning briefings automatically:
 
-```json5
+```json
 {
   agents: {
     defaults: {

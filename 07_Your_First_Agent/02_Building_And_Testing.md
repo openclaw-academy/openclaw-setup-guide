@@ -6,7 +6,7 @@ Time to build your agent. We'll implement the personal assistant we planned, ver
 
 Create or update `~/.openclaw/openclaw.json`:
 
-```json5
+```json
 {
   // Gateway authentication
   gateway: {

@@ -27,7 +27,7 @@ This displays a QR code in your terminal.
 
 Add WhatsApp config to `~/.openclaw/openclaw.json`:
 
-```json5
+```json
 {
   channels: {
     whatsapp: {
@@ -51,7 +51,7 @@ You should see WhatsApp listed as "connected."
 
 ### WhatsApp-Specific Settings
 
-```json5
+```json
 {
   channels: {
     whatsapp: {
@@ -67,7 +67,7 @@ You should see WhatsApp listed as "connected."
 
 A useful trick: include your **own** phone number in `allowFrom` to enable self-chat mode. Messages from your own number are treated as commands, and native @mentions in groups are ignored (only text patterns trigger).
 
-```json5
+```json
 {
   channels: {
     whatsapp: {
@@ -90,7 +90,7 @@ A useful trick: include your **own** phone number in `allowFrom` to enable self-
 
 Run multiple WhatsApp accounts:
 
-```json5
+```json
 {
   channels: {
     whatsapp: {
@@ -122,7 +122,7 @@ Telegram uses the Bot API and is the simplest channel to configure.
 
 Add the token to your config:
 
-```json5
+```json
 {
   channels: {
     telegram: {
@@ -165,7 +165,7 @@ openclaw pairing approve telegram <code>
 
 Telegram supports rich formatting and features that WhatsApp doesn't:
 
-```json5
+```json
 {
   channels: {
     telegram: {
@@ -190,7 +190,7 @@ Adding your bot to a Telegram group:
 2. The bot needs to be an admin to see messages (or enable "group privacy" mode off via BotFather: `/setprivacy` → Disable)
 3. Configure the group in your config:
 
-```json5
+```json
 {
   channels: {
     telegram: {

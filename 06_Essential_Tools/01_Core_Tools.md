@@ -5,6 +5,7 @@ OpenClaw comes with powerful built-in tools. Understanding what's available help
 ## Tool Categories
 
 ```mermaid
+%%{init: {'theme': 'dark'}}%%
 flowchart TD
     subgraph Core["Core Tools"]
         FS["📁 File System<br/>read, write, edit"]
@@ -100,7 +101,7 @@ Returns: Titles, URLs, and snippets for top results
 ```
 
 Configuration:
-```json5
+```json
 {
   tools: {
     web: {
@@ -134,7 +135,7 @@ Options:
 
 You can restrict which tools are available:
 
-```json5
+```json
 {
   tools: {
     // Global deny list (deny wins over allow)
@@ -169,7 +170,7 @@ Use `group:*` in allow/deny lists:
 - `group:memory` — `memory_search`, `memory_get`
 
 Example:
-```json5
+```json
 {
   tools: {
     allow: ["group:fs", "group:web"],

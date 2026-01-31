@@ -22,6 +22,7 @@ Most AI assistants live in a browser tab. You type, they respond, you close the 
 Think of OpenClaw as three things working together:
 
 ```mermaid
+%%{init: {'theme': 'dark'}}%%
 flowchart TD
     A["🧠 AI Model<br/>Claude, GPT, Gemini, etc."] 
     B["⚙️ Gateway<br/>The engine on your machine"]

@@ -24,7 +24,7 @@ Discord requires creating a bot application and inviting it to your server.
 
 ### Step 3: Configure Discord
 
-```json5
+```json
 {
   channels: {
     discord: {
@@ -83,7 +83,7 @@ Slack uses Socket Mode, which requires both a **bot token** and an **app token**
 
 ### Step 2: Configure Slack
 
-```json5
+```json
 {
   channels: {
     slack: {
@@ -114,7 +114,7 @@ SLACK_APP_TOKEN=xapp-...
 
 Signal uses `signal-cli` for integration:
 
-```json5
+```json
 {
   channels: {
     signal: {
@@ -139,7 +139,7 @@ Two options for iMessage:
 
 BlueBubbles runs a macOS server and provides a REST API:
 
-```json5
+```json
 {
   channels: {
     bluebubbles: {
@@ -152,7 +152,7 @@ BlueBubbles runs a macOS server and provides a REST API:
 
 ### Option B: imsg CLI (Legacy)
 
-```json5
+```json
 {
   channels: {
     imessage: {
@@ -173,7 +173,7 @@ Requires Full Disk Access to the Messages database.
 
 Google Chat uses a service account and HTTP webhooks:
 
-```json5
+```json
 {
   channels: {
     googlechat: {
@@ -195,7 +195,7 @@ Google Chat uses a service account and HTTP webhooks:
 
 You can run all channels simultaneously. Each channel has independent auth and policies:
 
-```json5
+```json
 {
   channels: {
     whatsapp: {
@@ -221,7 +221,7 @@ You can run all channels simultaneously. Each channel has independent auth and p
 
 If the same person messages you on multiple platforms, you can link their identities:
 
-```json5
+```json
 {
   session: {
     dmScope: "per-peer",

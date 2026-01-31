@@ -6,7 +6,7 @@ OpenClaw has two layers of authentication: **Gateway auth** (who can connect to 
 
 The Gateway requires authentication for all WebSocket connections. This is configured in `gateway.auth`:
 
-```json5
+```json
 {
   gateway: {
     auth: {
@@ -22,6 +22,7 @@ The Gateway requires authentication for all WebSocket connections. This is confi
 ### How Token Auth Works
 
 ```mermaid
+%%{init: {'theme': 'dark'}}%%
 sequenceDiagram
     participant C as Client
     participant G as Gateway
@@ -48,7 +49,7 @@ OPENCLAW_GATEWAY_TOKEN=your-secret-token-here
 
 Then reference it in config:
 
-```json5
+```json
 {
   gateway: {
     auth: {
@@ -68,7 +69,7 @@ openclaw doctor --generate-gateway-token
 
 Each channel has its own DM policy that controls who can message your bot:
 
-```json5
+```json
 {
   channels: {
     whatsapp: {
@@ -116,7 +117,7 @@ Pairing codes expire after 1 hour. A maximum of 3 pending requests per channel a
 
 Groups have their own controls, separate from DM policies:
 
-```json5
+```json
 {
   channels: {
     whatsapp: {
@@ -147,7 +148,7 @@ Groups have their own controls, separate from DM policies:
 
 Control when your agent responds in groups:
 
-```json5
+```json
 {
   agents: {
     list: [{
@@ -168,7 +169,7 @@ The agent responds to group messages only when:
 
 Elevated mode allows the agent to run shell commands on the host (bypassing sandbox). This requires explicit allowlisting:
 
-```json5
+```json
 {
   tools: {
     elevated: {
@@ -188,7 +189,7 @@ Elevated mode allows the agent to run shell commands on the host (bypassing sand
 
 Here's a safe starting config that balances usability with security:
 
-```json5
+```json
 {
   gateway: {
     auth: { token: "${OPENCLAW_GATEWAY_TOKEN}" }

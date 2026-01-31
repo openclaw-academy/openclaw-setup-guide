@@ -7,7 +7,7 @@ The workspace is your agent's home. It's where personality, instructions, memory
 Default: `~/.openclaw/workspace/`
 
 Override in config:
-```json5
+```json
 {
   agents: { defaults: { workspace: "~/.openclaw/workspace" } }
 }
@@ -155,6 +155,7 @@ On each heartbeat:
 When a new session starts, OpenClaw injects workspace files into the agent's context in this order:
 
 ```mermaid
+%%{init: {'theme': 'dark'}}%%
 flowchart TD
     A["AGENTS.md"] --> B["SOUL.md"]
     B --> C["USER.md"]
@@ -172,7 +173,7 @@ flowchart TD
 
 Large files are truncated to prevent bloated system prompts:
 
-```json5
+```json
 {
   agents: { defaults: { bootstrapMaxChars: 20000 } }
 }

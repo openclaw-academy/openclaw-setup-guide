@@ -8,7 +8,7 @@ OpenClaw's config lives at `~/.openclaw/openclaw.json`. It's a JSON5 file (comme
 
 Here's the smallest useful config:
 
-```json5
+```json
 {
   agents: { defaults: { workspace: "~/.openclaw/workspace" } },
   channels: { whatsapp: { allowFrom: ["+15555550123"] } }
@@ -21,7 +21,7 @@ That's it. Two lines that set your workspace and restrict WhatsApp DMs to your p
 
 The config is organised into top-level sections:
 
-```json5
+```json
 {
   // Where the Gateway listens
   gateway: { port: 18789, bind: "loopback" },
@@ -77,7 +77,7 @@ Neither `.env` file overrides existing environment variables.
 
 You can also define environment variables inline in config:
 
-```json5
+```json
 {
   env: {
     BRAVE_API_KEY: "BSA...",
@@ -92,7 +92,7 @@ You can also define environment variables inline in config:
 
 Reference environment variables in any config string value using `${VAR_NAME}`:
 
-```json5
+```json
 {
   gateway: {
     auth: {
@@ -108,7 +108,7 @@ Reference environment variables in any config string value using `${VAR_NAME}`:
 
 For large configurations, split into multiple files:
 
-```json5
+```json
 // ~/.openclaw/openclaw.json
 {
   gateway: { port: 18789 },
@@ -117,7 +117,7 @@ For large configurations, split into multiple files:
 }
 ```
 
-```json5
+```json
 // ~/.openclaw/agents.json5
 {
   defaults: { workspace: "~/.openclaw/workspace" },

@@ -46,6 +46,7 @@ Before installing, decide how you want to run OpenClaw:
 ### Where Will the Gateway Run?
 
 ```mermaid
+%%{init: {'theme': 'dark'}}%%
 flowchart TD
     A["Where will you run the Gateway?"]
     

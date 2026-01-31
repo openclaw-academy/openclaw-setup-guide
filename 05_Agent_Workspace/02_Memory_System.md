@@ -71,6 +71,7 @@ The agent should write to memory when:
 When a session nears compaction (running out of context space), OpenClaw triggers a **silent memory flush**:
 
 ```mermaid
+%%{init: {'theme': 'dark'}}%%
 flowchart LR
     A["Session growing"] --> B{"Near compaction<br/>limit?"}
     B -->|Yes| C["Silent flush prompt"]
@@ -83,7 +84,7 @@ flowchart LR
 
 This is configured via:
 
-```json5
+```json
 {
   agents: {
     defaults: {
@@ -102,7 +103,7 @@ This is configured via:
 
 OpenClaw can build a semantic index over your memory files so you can search by meaning, not just keywords:
 
-```json5
+```json
 {
   agents: {
     defaults: {
@@ -136,7 +137,7 @@ For best results, OpenClaw combines:
 - **Vector search** — Finds semantically similar content ("the meeting" matches "the interview")
 - **BM25 keyword search** — Finds exact matches (IDs, code symbols, specific terms)
 
-```json5
+```json
 {
   agents: {
     defaults: {
