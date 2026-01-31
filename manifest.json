@@ -1,0 +1,289 @@
+{
+  "id": "openclaw-setup-guide",
+  "title": "Setting Up OpenClaw Safely",
+  "description": "<p>Your complete guide to installing, configuring, and running OpenClaw — the open-source AI agent that lives on your machine and talks to you through WhatsApp, Telegram, Discord, and more.</p><p>This hands-on course walks you through every step: from first install to your first working agent. Every config example uses <strong>real OpenClaw settings</strong> you can copy and paste.</p><p><strong>What you'll learn:</strong> Architecture and how it works, installation on any platform, model provider setup, connecting chat channels, shaping your agent's personality with workspace files, essential tools, and building a useful agent from scratch.</p>",
+  "coverImage": "cover.svg",
+  "estimatedDuration": "3-5 hours",
+  "modules": [
+    {
+      "id": "01_What_Is_OpenClaw",
+      "title": "What Is OpenClaw?",
+      "index": 1,
+      "description": "Understanding what OpenClaw does, how it works, and why architecture matters for setup.",
+      "lessons": [
+        {
+          "id": "01_What_Is_OpenClaw|||01_The_Big_Picture",
+          "moduleId": "01_What_Is_OpenClaw",
+          "title": "The Big Picture",
+          "type": "content",
+          "index": 1,
+          "markdownPath": "/courses/openclaw-setup-guide/01_What_Is_OpenClaw/01_The_Big_Picture.md"
+        },
+        {
+          "id": "01_What_Is_OpenClaw|||02_Architecture_Deep_Dive",
+          "moduleId": "01_What_Is_OpenClaw",
+          "title": "Architecture Deep Dive",
+          "type": "content",
+          "index": 2,
+          "markdownPath": "/courses/openclaw-setup-guide/01_What_Is_OpenClaw/02_Architecture_Deep_Dive.md"
+        },
+        {
+          "id": "01_What_Is_OpenClaw|||03_Quiz",
+          "moduleId": "01_What_Is_OpenClaw",
+          "title": "Knowledge Check",
+          "type": "quiz",
+          "index": 3,
+          "quizPath": "/courses/openclaw-setup-guide/01_What_Is_OpenClaw/03_Quiz.json"
+        }
+      ]
+    },
+    {
+      "id": "02_Installation",
+      "title": "Installation",
+      "index": 2,
+      "description": "Getting OpenClaw installed on macOS, Linux, Windows (WSL2), Docker, or from source.",
+      "lessons": [
+        {
+          "id": "02_Installation|||01_Prerequisites_And_Planning",
+          "moduleId": "02_Installation",
+          "title": "Prerequisites and Planning",
+          "type": "content",
+          "index": 1,
+          "markdownPath": "/courses/openclaw-setup-guide/02_Installation/01_Prerequisites_And_Planning.md"
+        },
+        {
+          "id": "02_Installation|||02_Installing_OpenClaw",
+          "moduleId": "02_Installation",
+          "title": "Installing OpenClaw",
+          "type": "content",
+          "index": 2,
+          "markdownPath": "/courses/openclaw-setup-guide/02_Installation/02_Installing_OpenClaw.md"
+        },
+        {
+          "id": "02_Installation|||03_The_Onboarding_Wizard",
+          "moduleId": "02_Installation",
+          "title": "The Onboarding Wizard",
+          "type": "content",
+          "index": 3,
+          "markdownPath": "/courses/openclaw-setup-guide/02_Installation/03_The_Onboarding_Wizard.md"
+        },
+        {
+          "id": "02_Installation|||04_Quiz",
+          "moduleId": "02_Installation",
+          "title": "Knowledge Check",
+          "type": "quiz",
+          "index": 4,
+          "quizPath": "/courses/openclaw-setup-guide/02_Installation/04_Quiz.json"
+        }
+      ]
+    },
+    {
+      "id": "03_First_Configuration",
+      "title": "First Configuration",
+      "index": 3,
+      "description": "Understanding openclaw.json, setting up model providers, and configuring authentication.",
+      "lessons": [
+        {
+          "id": "03_First_Configuration|||01_Understanding_The_Config",
+          "moduleId": "03_First_Configuration",
+          "title": "Understanding the Config File",
+          "type": "content",
+          "index": 1,
+          "markdownPath": "/courses/openclaw-setup-guide/03_First_Configuration/01_Understanding_The_Config.md"
+        },
+        {
+          "id": "03_First_Configuration|||02_Model_Providers",
+          "moduleId": "03_First_Configuration",
+          "title": "Model Providers — Giving Your Agent a Brain",
+          "type": "content",
+          "index": 2,
+          "markdownPath": "/courses/openclaw-setup-guide/03_First_Configuration/02_Model_Providers.md"
+        },
+        {
+          "id": "03_First_Configuration|||03_Authentication_And_Access",
+          "moduleId": "03_First_Configuration",
+          "title": "Authentication and Access Control",
+          "type": "content",
+          "index": 3,
+          "markdownPath": "/courses/openclaw-setup-guide/03_First_Configuration/03_Authentication_And_Access.md"
+        },
+        {
+          "id": "03_First_Configuration|||04_Quiz",
+          "moduleId": "03_First_Configuration",
+          "title": "Knowledge Check",
+          "type": "quiz",
+          "index": 4,
+          "quizPath": "/courses/openclaw-setup-guide/03_First_Configuration/04_Quiz.json"
+        }
+      ]
+    },
+    {
+      "id": "04_Connecting_Channels",
+      "title": "Connecting Channels",
+      "index": 4,
+      "description": "Setting up WhatsApp, Telegram, Discord, Slack, Signal, and other chat platforms.",
+      "lessons": [
+        {
+          "id": "04_Connecting_Channels|||01_Channel_Overview",
+          "moduleId": "04_Connecting_Channels",
+          "title": "Channel Overview — How Chat Routing Works",
+          "type": "content",
+          "index": 1,
+          "markdownPath": "/courses/openclaw-setup-guide/04_Connecting_Channels/01_Channel_Overview.md"
+        },
+        {
+          "id": "04_Connecting_Channels|||02_WhatsApp_And_Telegram",
+          "moduleId": "04_Connecting_Channels",
+          "title": "WhatsApp and Telegram Setup",
+          "type": "content",
+          "index": 2,
+          "markdownPath": "/courses/openclaw-setup-guide/04_Connecting_Channels/02_WhatsApp_And_Telegram.md"
+        },
+        {
+          "id": "04_Connecting_Channels|||03_Discord_Slack_And_More",
+          "moduleId": "04_Connecting_Channels",
+          "title": "Discord, Slack, and Other Channels",
+          "type": "content",
+          "index": 3,
+          "markdownPath": "/courses/openclaw-setup-guide/04_Connecting_Channels/03_Discord_Slack_And_More.md"
+        },
+        {
+          "id": "04_Connecting_Channels|||04_Quiz",
+          "moduleId": "04_Connecting_Channels",
+          "title": "Knowledge Check",
+          "type": "quiz",
+          "index": 4,
+          "quizPath": "/courses/openclaw-setup-guide/04_Connecting_Channels/04_Quiz.json"
+        }
+      ]
+    },
+    {
+      "id": "05_Agent_Workspace",
+      "title": "Agent Workspace",
+      "index": 5,
+      "description": "Shaping your agent's personality, memory, and behavior through workspace files.",
+      "lessons": [
+        {
+          "id": "05_Agent_Workspace|||01_Workspace_Files_Explained",
+          "moduleId": "05_Agent_Workspace",
+          "title": "Workspace Files Explained",
+          "type": "content",
+          "index": 1,
+          "markdownPath": "/courses/openclaw-setup-guide/05_Agent_Workspace/01_Workspace_Files_Explained.md"
+        },
+        {
+          "id": "05_Agent_Workspace|||02_Memory_System",
+          "moduleId": "05_Agent_Workspace",
+          "title": "The Memory System",
+          "type": "content",
+          "index": 2,
+          "markdownPath": "/courses/openclaw-setup-guide/05_Agent_Workspace/02_Memory_System.md"
+        },
+        {
+          "id": "05_Agent_Workspace|||03_Skills_And_Extensions",
+          "moduleId": "05_Agent_Workspace",
+          "title": "Skills and Extensions",
+          "type": "content",
+          "index": 3,
+          "markdownPath": "/courses/openclaw-setup-guide/05_Agent_Workspace/03_Skills_And_Extensions.md"
+        },
+        {
+          "id": "05_Agent_Workspace|||04_Quiz",
+          "moduleId": "05_Agent_Workspace",
+          "title": "Knowledge Check",
+          "type": "quiz",
+          "index": 4,
+          "quizPath": "/courses/openclaw-setup-guide/05_Agent_Workspace/04_Quiz.json"
+        }
+      ]
+    },
+    {
+      "id": "06_Essential_Tools",
+      "title": "Essential Tools",
+      "index": 6,
+      "description": "Understanding the tools your agent can use — browser, exec, web search, files, nodes, and more.",
+      "lessons": [
+        {
+          "id": "06_Essential_Tools|||01_Core_Tools",
+          "moduleId": "06_Essential_Tools",
+          "title": "Core Tools — Files, Shell, and Web",
+          "type": "content",
+          "index": 1,
+          "markdownPath": "/courses/openclaw-setup-guide/06_Essential_Tools/01_Core_Tools.md"
+        },
+        {
+          "id": "06_Essential_Tools|||02_Browser_And_Advanced_Tools",
+          "moduleId": "06_Essential_Tools",
+          "title": "Browser, Nodes, and Advanced Tools",
+          "type": "content",
+          "index": 2,
+          "markdownPath": "/courses/openclaw-setup-guide/06_Essential_Tools/02_Browser_And_Advanced_Tools.md"
+        },
+        {
+          "id": "06_Essential_Tools|||03_Quiz",
+          "moduleId": "06_Essential_Tools",
+          "title": "Knowledge Check",
+          "type": "quiz",
+          "index": 3,
+          "quizPath": "/courses/openclaw-setup-guide/06_Essential_Tools/03_Quiz.json"
+        }
+      ]
+    },
+    {
+      "id": "07_Your_First_Agent",
+      "title": "Your First Agent",
+      "index": 7,
+      "description": "Hands-on: building a useful agent from scratch, testing it, and iterating.",
+      "lessons": [
+        {
+          "id": "07_Your_First_Agent|||01_Planning_Your_Agent",
+          "moduleId": "07_Your_First_Agent",
+          "title": "Planning Your Agent",
+          "type": "content",
+          "index": 1,
+          "markdownPath": "/courses/openclaw-setup-guide/07_Your_First_Agent/01_Planning_Your_Agent.md"
+        },
+        {
+          "id": "07_Your_First_Agent|||02_Building_And_Testing",
+          "moduleId": "07_Your_First_Agent",
+          "title": "Building and Testing",
+          "type": "content",
+          "index": 2,
+          "markdownPath": "/courses/openclaw-setup-guide/07_Your_First_Agent/02_Building_And_Testing.md"
+        },
+        {
+          "id": "07_Your_First_Agent|||03_Quiz",
+          "moduleId": "07_Your_First_Agent",
+          "title": "Knowledge Check",
+          "type": "quiz",
+          "index": 3,
+          "quizPath": "/courses/openclaw-setup-guide/07_Your_First_Agent/03_Quiz.json"
+        }
+      ]
+    },
+    {
+      "id": "08_Next_Steps",
+      "title": "Next Steps",
+      "index": 8,
+      "description": "Where to go from here — security hardening, multi-agent setups, the community, and beyond.",
+      "lessons": [
+        {
+          "id": "08_Next_Steps|||01_Leveling_Up",
+          "moduleId": "08_Next_Steps",
+          "title": "Leveling Up — What Comes Next",
+          "type": "content",
+          "index": 1,
+          "markdownPath": "/courses/openclaw-setup-guide/08_Next_Steps/01_Leveling_Up.md"
+        },
+        {
+          "id": "08_Next_Steps|||02_Final_Quiz",
+          "moduleId": "08_Next_Steps",
+          "title": "Final Assessment",
+          "type": "quiz",
+          "index": 2,
+          "quizPath": "/courses/openclaw-setup-guide/08_Next_Steps/02_Final_Quiz.json"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "title": "Final Assessment — Setting Up OpenClaw Safely",
+  "type": "quiz",
+  "passingScore": 75,
+  "questions": [
+    {
+      "id": "q1",
+      "questionNumber": 1,
+      "type": "MULTIPLE_CHOICE",
+      "question": "What is the single most important component of OpenClaw that manages everything?",
+      "questionHtml": "<p>What is the single most important component of OpenClaw that manages everything?</p>",
+      "answers": [
+        {"id": "q1_a", "text": "The AI model (Claude, GPT, etc.)", "textHtml": "<p>The AI model (Claude, GPT, etc.)</p>", "correct": false},
+        {"id": "q1_b", "text": "The Gateway daemon", "textHtml": "<p>The Gateway daemon</p>", "correct": true},
+        {"id": "q1_c", "text": "The WhatsApp connection", "textHtml": "<p>The WhatsApp connection</p>", "correct": false},
+        {"id": "q1_d", "text": "The workspace files", "textHtml": "<p>The workspace files</p>", "correct": false}
+      ],
+      "feedback": "The Gateway is the heart of OpenClaw — a single long-lived process that handles all channels, sessions, tools, and agent runs. Only one Gateway runs per host.",
+      "feedbackHtml": "<p>The Gateway is the heart of OpenClaw — a single long-lived process that handles all channels, sessions, tools, and agent runs.</p>"
+    },
+    {
+      "id": "q2",
+      "questionNumber": 2,
+      "type": "MULTIPLE_CHOICE",
+      "question": "What is the safest default DM policy for a personal agent?",
+      "questionHtml": "<p>What is the safest default DM policy for a personal agent?</p>",
+      "answers": [
+        {"id": "q2_a", "text": "open — anyone can message", "textHtml": "<p><code>open</code> — anyone can message</p>", "correct": false},
+        {"id": "q2_b", "text": "pairing — unknown senders need approval", "textHtml": "<p><code>pairing</code> — unknown senders need approval</p>", "correct": true},
+        {"id": "q2_c", "text": "disabled — all DMs blocked", "textHtml": "<p><code>disabled</code> — all DMs blocked</p>", "correct": false},
+        {"id": "q2_d", "text": "allowlist — only specific numbers", "textHtml": "<p><code>allowlist</code> — only specific numbers</p>", "correct": false}
+      ],
+      "feedback": "pairing is the recommended default — unknown senders receive a code that you must approve before the bot responds. allowlist is also safe but requires knowing all numbers upfront.",
+      "feedbackHtml": "<p><code>pairing</code> is the recommended default — unknown senders receive a code that you must approve. <code>allowlist</code> is also safe but requires knowing all numbers upfront.</p>"
+    },
+    {
+      "id": "q3",
+      "questionNumber": 3,
+      "type": "MULTIPLE_RESPONSE",
+      "question": "Select ALL that apply: Which files are injected into the agent's context at session start?",
+      "questionHtml": "<p>Select ALL that apply: Which files are injected into the agent's context at session start?</p>",
+      "answers": [
+        {"id": "q3_a", "text": "SOUL.md", "textHtml": "<p><code>SOUL.md</code></p>", "correct": true},
+        {"id": "q3_b", "text": "AGENTS.md", "textHtml": "<p><code>AGENTS.md</code></p>", "correct": true},
+        {"id": "q3_c", "text": "USER.md", "textHtml": "<p><code>USER.md</code></p>", "correct": true},
+        {"id": "q3_d", "text": "openclaw.json", "textHtml": "<p><code>openclaw.json</code></p>", "correct": false},
+        {"id": "q3_e", "text": "IDENTITY.md", "textHtml": "<p><code>IDENTITY.md</code></p>", "correct": true}
+      ],
+      "feedback": "SOUL.md, AGENTS.md, USER.md, IDENTITY.md, TOOLS.md, and HEARTBEAT.md are injected at session start. The config file (openclaw.json) is read by the Gateway, not injected into agent context.",
+      "feedbackHtml": "<p>Workspace files (SOUL.md, AGENTS.md, USER.md, IDENTITY.md, TOOLS.md, HEARTBEAT.md) are injected. The config file (<code>openclaw.json</code>) is read by the Gateway, not injected.</p>"
+    },
+    {
+      "id": "q4",
+      "questionNumber": 4,
+      "type": "MULTIPLE_CHOICE",
+      "question": "Which command shows a QR code for linking WhatsApp?",
+      "questionHtml": "<p>Which command shows a QR code for linking WhatsApp?</p>",
+      "answers": [
+        {"id": "q4_a", "text": "openclaw whatsapp link", "textHtml": "<p><code>openclaw whatsapp link</code></p>", "correct": false},
+        {"id": "q4_b", "text": "openclaw channels login", "textHtml": "<p><code>openclaw channels login</code></p>", "correct": true},
+        {"id": "q4_c", "text": "openclaw connect whatsapp", "textHtml": "<p><code>openclaw connect whatsapp</code></p>", "correct": false},
+        {"id": "q4_d", "text": "openclaw pair whatsapp", "textHtml": "<p><code>openclaw pair whatsapp</code></p>", "correct": false}
+      ],
+      "feedback": "openclaw channels login displays the QR code for WhatsApp linking. Scan it via WhatsApp → Settings → Linked Devices on your phone.",
+      "feedbackHtml": "<p><code>openclaw channels login</code> displays the QR code for WhatsApp linking. Scan it via WhatsApp → Settings → Linked Devices.</p>"
+    },
+    {
+      "id": "q5",
+      "questionNumber": 5,
+      "type": "MATCHING",
+      "question": "Match each tool group to the tools it contains:",
+      "questionHtml": "<p>Match each tool group to the tools it contains:</p>",
+      "answers": [
+        {"id": "q5_a", "text": "group:fs", "textHtml": "<p><code>group:fs</code></p>", "matchText": "read, write, edit, apply_patch", "matchTextHtml": "<p>read, write, edit, apply_patch</p>", "correct": true},
+        {"id": "q5_b", "text": "group:runtime", "textHtml": "<p><code>group:runtime</code></p>", "matchText": "exec, bash, process", "matchTextHtml": "<p>exec, bash, process</p>", "correct": true},
+        {"id": "q5_c", "text": "group:web", "textHtml": "<p><code>group:web</code></p>", "matchText": "web_search, web_fetch", "matchTextHtml": "<p>web_search, web_fetch</p>", "correct": true},
+        {"id": "q5_d", "text": "group:memory", "textHtml": "<p><code>group:memory</code></p>", "matchText": "memory_search, memory_get", "matchTextHtml": "<p>memory_search, memory_get</p>", "correct": true}
+      ],
+      "feedback": "group:fs = file system (read/write/edit), group:runtime = shell (exec/bash/process), group:web = web tools (search/fetch), group:memory = memory tools (search/get).",
+      "feedbackHtml": "<p><code>group:fs</code> = file system, <code>group:runtime</code> = shell, <code>group:web</code> = web tools, <code>group:memory</code> = memory tools.</p>"
+    },
+    {
+      "id": "q6",
+      "questionNumber": 6,
+      "type": "MULTIPLE_CHOICE",
+      "question": "What happens if your OpenClaw config has an unknown key or typo?",
+      "questionHtml": "<p>What happens if your OpenClaw config has an unknown key or typo?</p>",
+      "answers": [
+        {"id": "q6_a", "text": "The Gateway ignores the unknown key and starts anyway", "textHtml": "<p>The Gateway ignores the unknown key and starts anyway</p>", "correct": false},
+        {"id": "q6_b", "text": "The Gateway refuses to start until the config is fixed", "textHtml": "<p>The Gateway refuses to start until the config is fixed</p>", "correct": true},
+        {"id": "q6_c", "text": "The Gateway uses default values for the typo'd field", "textHtml": "<p>The Gateway uses default values for the typo'd field</p>", "correct": false},
+        {"id": "q6_d", "text": "The Gateway logs a warning but continues", "textHtml": "<p>The Gateway logs a warning but continues</p>", "correct": false}
+      ],
+      "feedback": "OpenClaw uses strict config validation. Unknown keys, malformed types, or invalid values cause the Gateway to refuse to start. Run 'openclaw doctor' to diagnose and fix issues.",
+      "feedbackHtml": "<p>OpenClaw uses strict config validation. The Gateway refuses to start on config errors. Run <code>openclaw doctor</code> to diagnose and fix issues.</p>"
+    },
+    {
+      "id": "q7",
+      "questionNumber": 7,
+      "type": "MULTIPLE_CHOICE",
+      "question": "Where is the agent's long-term memory file stored?",
+      "questionHtml": "<p>Where is the agent's long-term memory file stored?</p>",
+      "answers": [
+        {"id": "q7_a", "text": "~/.openclaw/memory.md", "textHtml": "<p><code>~/.openclaw/memory.md</code></p>", "correct": false},
+        {"id": "q7_b", "text": "~/.openclaw/workspace/MEMORY.md", "textHtml": "<p><code>~/.openclaw/workspace/MEMORY.md</code></p>", "correct": true},
+        {"id": "q7_c", "text": "~/.openclaw/agents/main/memory.md", "textHtml": "<p><code>~/.openclaw/agents/main/memory.md</code></p>", "correct": false},
+        {"id": "q7_d", "text": "~/MEMORY.md", "textHtml": "<p><code>~/MEMORY.md</code></p>", "correct": false}
+      ],
+      "feedback": "Long-term memory is stored in MEMORY.md in the workspace (default: ~/.openclaw/workspace/MEMORY.md). Daily logs go to memory/YYYY-MM-DD.md in the same workspace.",
+      "feedbackHtml": "<p>Long-term memory is at <code>~/.openclaw/workspace/MEMORY.md</code>. Daily logs go to <code>memory/YYYY-MM-DD.md</code> in the same workspace.</p>"
+    },
+    {
+      "id": "q8",
+      "questionNumber": 8,
+      "type": "MULTIPLE_CHOICE",
+      "question": "What should you do immediately after completing this course?",
+      "questionHtml": "<p>What should you do immediately after completing this course?</p>",
+      "answers": [
+        {"id": "q8_a", "text": "Enable all tools and set dmPolicy to 'open'", "textHtml": "<p>Enable all tools and set <code>dmPolicy</code> to <code>'open'</code></p>", "correct": false},
+        {"id": "q8_b", "text": "Take Course 2: Security Hardening", "textHtml": "<p>Take Course 2: Security Hardening</p>", "correct": true},
+        {"id": "q8_c", "text": "Delete all workspace files and start over", "textHtml": "<p>Delete all workspace files and start over</p>", "correct": false},
+        {"id": "q8_d", "text": "Share your config publicly for feedback", "textHtml": "<p>Share your config publicly for feedback</p>", "correct": false}
+      ],
+      "feedback": "Course 2: Security Hardening is the critical next step. It covers prompt injection, sandboxing, secrets management, and incident response — essential for any production agent.",
+      "feedbackHtml": "<p>Course 2: Security Hardening is the critical next step. It covers prompt injection, sandboxing, secrets management, and incident response — essential for any production agent.</p>"
+    },
+    {
+      "id": "q9",
+      "questionNumber": 9,
+      "type": "MULTIPLE_RESPONSE",
+      "question": "Select ALL valid ways to specify a model in OpenClaw config:",
+      "questionHtml": "<p>Select ALL valid ways to specify a model in OpenClaw config:</p>",
+      "answers": [
+        {"id": "q9_a", "text": "anthropic/claude-sonnet-4-5", "textHtml": "<p><code>anthropic/claude-sonnet-4-5</code></p>", "correct": true},
+        {"id": "q9_b", "text": "openai/gpt-5.2", "textHtml": "<p><code>openai/gpt-5.2</code></p>", "correct": true},
+        {"id": "q9_c", "text": "claude-sonnet-4-5 (no provider)", "textHtml": "<p><code>claude-sonnet-4-5</code> (no provider)</p>", "correct": false},
+        {"id": "q9_d", "text": "openrouter/meta-llama/llama-3.3-70b-instruct", "textHtml": "<p><code>openrouter/meta-llama/llama-3.3-70b-instruct</code></p>", "correct": true}
+      ],
+      "feedback": "Model refs always use provider/model format (e.g., anthropic/claude-sonnet-4-5). For OpenRouter models that have slashes in the model ID, include the full path after the provider prefix.",
+      "feedbackHtml": "<p>Model refs always use <code>provider/model</code> format. For OpenRouter models with slashes, include the full path after the provider prefix.</p>"
+    },
+    {
+      "id": "q10",
+      "questionNumber": 10,
+      "type": "MULTIPLE_CHOICE",
+      "question": "What's the recommended first place to test your agent before using WhatsApp?",
+      "questionHtml": "<p>What's the recommended first place to test your agent before using WhatsApp?</p>",
+      "answers": [
+        {"id": "q10_a", "text": "Telegram", "textHtml": "<p>Telegram</p>", "correct": false},
+        {"id": "q10_b", "text": "Control UI (web interface at 127.0.0.1:18789)", "textHtml": "<p>Control UI (web interface at <code>127.0.0.1:18789</code>)</p>", "correct": true},
+        {"id": "q10_c", "text": "Discord", "textHtml": "<p>Discord</p>", "correct": false},
+        {"id": "q10_d", "text": "Directly on WhatsApp", "textHtml": "<p>Directly on WhatsApp</p>", "correct": false}
+      ],
+      "feedback": "The Control UI works with zero channel configuration. Test there first to verify your agent works, then add channel-specific connections like WhatsApp.",
+      "feedbackHtml": "<p>The Control UI works with zero channel configuration. Test there first, then add channel-specific connections like WhatsApp.</p>"
+    }
+  ]
+}

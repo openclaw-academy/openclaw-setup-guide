@@ -1,0 +1,97 @@
+{
+  "title": "Module 7 Quiz — Your First Agent",
+  "type": "quiz",
+  "passingScore": 70,
+  "questions": [
+    {
+      "id": "q1",
+      "questionNumber": 1,
+      "type": "MULTIPLE_RESPONSE",
+      "question": "Select ALL that apply: What questions should you answer before building an agent?",
+      "questionHtml": "<p>Select ALL that apply: What questions should you answer before building an agent?</p>",
+      "answers": [
+        {"id": "q1_a", "text": "What problem does it solve?", "textHtml": "<p>What problem does it solve?</p>", "correct": true},
+        {"id": "q1_b", "text": "Who is it for?", "textHtml": "<p>Who is it for?</p>", "correct": true},
+        {"id": "q1_c", "text": "What should it NOT do?", "textHtml": "<p>What should it NOT do?</p>", "correct": true},
+        {"id": "q1_d", "text": "How much will it cost to build?", "textHtml": "<p>How much will it cost to build?</p>", "correct": false}
+      ],
+      "feedback": "Great agents start with clear answers to: What problem does it solve? Who is it for? What should it NOT do? Cost isn't a blocking question — OpenClaw is free, you just pay for model API usage.",
+      "feedbackHtml": "<p>Great agents start with: What problem does it solve? Who is it for? What should it NOT do? Cost isn't a blocking question — OpenClaw is free, you just pay for model API usage.</p>"
+    },
+    {
+      "id": "q2",
+      "questionNumber": 2,
+      "type": "MULTIPLE_CHOICE",
+      "question": "Where should you test your agent first before using WhatsApp?",
+      "questionHtml": "<p>Where should you test your agent first before using WhatsApp?</p>",
+      "answers": [
+        {"id": "q2_a", "text": "Directly on WhatsApp", "textHtml": "<p>Directly on WhatsApp</p>", "correct": false},
+        {"id": "q2_b", "text": "The Control UI (web interface)", "textHtml": "<p>The Control UI (web interface)</p>", "correct": true},
+        {"id": "q2_c", "text": "Telegram first, then WhatsApp", "textHtml": "<p>Telegram first, then WhatsApp</p>", "correct": false},
+        {"id": "q2_d", "text": "A production server", "textHtml": "<p>A production server</p>", "correct": false}
+      ],
+      "feedback": "Test in the Control UI first (run 'openclaw dashboard'). It works with zero channel configuration and gives you immediate feedback. Once working there, test on your actual channel.",
+      "feedbackHtml": "<p>Test in the Control UI first (run <code>openclaw dashboard</code>). It works with zero channel configuration and gives immediate feedback. Once working there, test on your actual channel.</p>"
+    },
+    {
+      "id": "q3",
+      "questionNumber": 3,
+      "type": "MATCHING",
+      "question": "Match each workspace file to the type of content it should contain:",
+      "questionHtml": "<p>Match each workspace file to the type of content it should contain:</p>",
+      "answers": [
+        {"id": "q3_a", "text": "SOUL.md", "textHtml": "<p><code>SOUL.md</code></p>", "matchText": "\"Keep responses under 3 sentences\"", "matchTextHtml": "<p>\"Keep responses under 3 sentences\"</p>", "correct": true},
+        {"id": "q3_b", "text": "AGENTS.md", "textHtml": "<p><code>AGENTS.md</code></p>", "matchText": "\"Use gog calendar for scheduling\"", "matchTextHtml": "<p>\"Use gog calendar for scheduling\"</p>", "correct": true},
+        {"id": "q3_c", "text": "USER.md", "textHtml": "<p><code>USER.md</code></p>", "matchText": "\"Timezone: America/New_York\"", "matchTextHtml": "<p>\"Timezone: America/New_York\"</p>", "correct": true},
+        {"id": "q3_d", "text": "IDENTITY.md", "textHtml": "<p><code>IDENTITY.md</code></p>", "matchText": "\"Name: Atlas, Emoji: 🦉\"", "matchTextHtml": "<p>\"Name: Atlas, Emoji: 🦉\"</p>", "correct": true}
+      ],
+      "feedback": "SOUL.md contains communication style rules, AGENTS.md contains tool usage instructions, USER.md contains user information like timezone, and IDENTITY.md holds the agent's name/emoji.",
+      "feedbackHtml": "<p><code>SOUL.md</code> = style rules, <code>AGENTS.md</code> = tool instructions, <code>USER.md</code> = user info, <code>IDENTITY.md</code> = agent name/emoji.</p>"
+    },
+    {
+      "id": "q4",
+      "questionNumber": 4,
+      "type": "MULTIPLE_CHOICE",
+      "question": "What command validates your configuration for errors?",
+      "questionHtml": "<p>What command validates your configuration for errors?</p>",
+      "answers": [
+        {"id": "q4_a", "text": "openclaw validate", "textHtml": "<p><code>openclaw validate</code></p>", "correct": false},
+        {"id": "q4_b", "text": "openclaw doctor", "textHtml": "<p><code>openclaw doctor</code></p>", "correct": true},
+        {"id": "q4_c", "text": "openclaw check", "textHtml": "<p><code>openclaw check</code></p>", "correct": false},
+        {"id": "q4_d", "text": "openclaw test", "textHtml": "<p><code>openclaw test</code></p>", "correct": false}
+      ],
+      "feedback": "openclaw doctor checks your configuration for errors and can fix common issues with --fix. Use it before and after making config changes.",
+      "feedbackHtml": "<p><code>openclaw doctor</code> checks your configuration for errors and can fix common issues with <code>--fix</code>. Use it before and after making config changes.</p>"
+    },
+    {
+      "id": "q5",
+      "questionNumber": 5,
+      "type": "MULTIPLE_CHOICE",
+      "question": "What's the recommended iteration approach for your first agent?",
+      "questionHtml": "<p>What's the recommended iteration approach for your first agent?</p>",
+      "answers": [
+        {"id": "q5_a", "text": "Build everything perfectly first, then never change it", "textHtml": "<p>Build everything perfectly first, then never change it</p>", "correct": false},
+        {"id": "q5_b", "text": "Start simple, use it, note friction points, adjust", "textHtml": "<p>Start simple, use it, note friction points, adjust</p>", "correct": true},
+        {"id": "q5_c", "text": "Copy someone else's config exactly", "textHtml": "<p>Copy someone else's config exactly</p>", "correct": false},
+        {"id": "q5_d", "text": "Enable all tools and restrict later", "textHtml": "<p>Enable all tools and restrict later</p>", "correct": false}
+      ],
+      "feedback": "Start simple, use it for a week, note friction points, then update workspace files and config. It's easier to add capabilities than to lock down later.",
+      "feedbackHtml": "<p>Start simple, use it for a week, note friction points, then update workspace files and config. It's easier to add capabilities than to lock down later.</p>"
+    },
+    {
+      "id": "q6",
+      "questionNumber": 6,
+      "type": "MULTIPLE_CHOICE",
+      "question": "If your agent's responses are too verbose, what file should you update?",
+      "questionHtml": "<p>If your agent's responses are too verbose, what file should you update?</p>",
+      "answers": [
+        {"id": "q6_a", "text": "AGENTS.md", "textHtml": "<p><code>AGENTS.md</code></p>", "correct": false},
+        {"id": "q6_b", "text": "SOUL.md", "textHtml": "<p><code>SOUL.md</code></p>", "correct": true},
+        {"id": "q6_c", "text": "openclaw.json", "textHtml": "<p><code>openclaw.json</code></p>", "correct": false},
+        {"id": "q6_d", "text": "IDENTITY.md", "textHtml": "<p><code>IDENTITY.md</code></p>", "correct": false}
+      ],
+      "feedback": "SOUL.md controls communication style. Add rules like \"Maximum 3 sentences unless more detail is requested\" or \"Keep responses brief\" to reduce verbosity.",
+      "feedbackHtml": "<p><code>SOUL.md</code> controls communication style. Add rules like \"Maximum 3 sentences\" or \"Keep responses brief\" to reduce verbosity.</p>"
+    }
+  ]
+}

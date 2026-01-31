@@ -1,0 +1,98 @@
+{
+  "title": "Module 3 Quiz — First Configuration",
+  "type": "quiz",
+  "passingScore": 70,
+  "questions": [
+    {
+      "id": "q1",
+      "questionNumber": 1,
+      "type": "MULTIPLE_CHOICE",
+      "question": "What format is the OpenClaw config file?",
+      "questionHtml": "<p>What format is the OpenClaw config file?</p>",
+      "answers": [
+        {"id": "q1_a", "text": "YAML", "textHtml": "<p>YAML</p>", "correct": false},
+        {"id": "q1_b", "text": "JSON5 (JSON with comments and trailing commas)", "textHtml": "<p>JSON5 (JSON with comments and trailing commas)</p>", "correct": true},
+        {"id": "q1_c", "text": "TOML", "textHtml": "<p>TOML</p>", "correct": false},
+        {"id": "q1_d", "text": "Plain JSON (no comments)", "textHtml": "<p>Plain JSON (no comments)</p>", "correct": false}
+      ],
+      "feedback": "OpenClaw uses JSON5, which is JSON with support for comments (// and /* */), trailing commas, unquoted keys, and other conveniences. The file lives at ~/.openclaw/openclaw.json.",
+      "feedbackHtml": "<p>OpenClaw uses JSON5, which is JSON with support for comments, trailing commas, unquoted keys, and other conveniences. The file lives at <code>~/.openclaw/openclaw.json</code>.</p>"
+    },
+    {
+      "id": "q2",
+      "questionNumber": 2,
+      "type": "MULTIPLE_CHOICE",
+      "question": "What is the correct format for specifying a model in the config?",
+      "questionHtml": "<p>What is the correct format for specifying a model in the config?</p>",
+      "answers": [
+        {"id": "q2_a", "text": "Just the model name: \"claude-sonnet-4-5\"", "textHtml": "<p>Just the model name: <code>\"claude-sonnet-4-5\"</code></p>", "correct": false},
+        {"id": "q2_b", "text": "Provider/model: \"anthropic/claude-sonnet-4-5\"", "textHtml": "<p>Provider/model: <code>\"anthropic/claude-sonnet-4-5\"</code></p>", "correct": true},
+        {"id": "q2_c", "text": "Model@provider: \"claude-sonnet-4-5@anthropic\"", "textHtml": "<p>Model@provider: <code>\"claude-sonnet-4-5@anthropic\"</code></p>", "correct": false},
+        {"id": "q2_d", "text": "URL format: \"https://anthropic.com/claude-sonnet-4-5\"", "textHtml": "<p>URL format: <code>\"https://anthropic.com/claude-sonnet-4-5\"</code></p>", "correct": false}
+      ],
+      "feedback": "Model refs use the format provider/model, e.g., 'anthropic/claude-sonnet-4-5', 'openai/gpt-5.2', or 'google/gemini-3-pro-preview'. The provider prefix is split on the first '/'.",
+      "feedbackHtml": "<p>Model refs use the format <code>provider/model</code>, e.g., <code>anthropic/claude-sonnet-4-5</code>, <code>openai/gpt-5.2</code>, or <code>google/gemini-3-pro-preview</code>.</p>"
+    },
+    {
+      "id": "q3",
+      "questionNumber": 3,
+      "type": "MULTIPLE_RESPONSE",
+      "question": "Select ALL that apply: Which DM policies does OpenClaw support?",
+      "questionHtml": "<p>Select ALL that apply: Which DM policies does OpenClaw support?</p>",
+      "answers": [
+        {"id": "q3_a", "text": "pairing", "textHtml": "<p><code>pairing</code></p>", "correct": true},
+        {"id": "q3_b", "text": "allowlist", "textHtml": "<p><code>allowlist</code></p>", "correct": true},
+        {"id": "q3_c", "text": "open", "textHtml": "<p><code>open</code></p>", "correct": true},
+        {"id": "q3_d", "text": "disabled", "textHtml": "<p><code>disabled</code></p>", "correct": true},
+        {"id": "q3_e", "text": "captcha", "textHtml": "<p><code>captcha</code></p>", "correct": false}
+      ],
+      "feedback": "OpenClaw supports four DM policies: pairing (default — code approval), allowlist (explicit numbers only), open (anyone — dangerous), and disabled (all DMs blocked). There is no captcha policy.",
+      "feedbackHtml": "<p>OpenClaw supports four DM policies: <code>pairing</code> (default — code approval), <code>allowlist</code> (explicit numbers only), <code>open</code> (anyone — dangerous), and <code>disabled</code> (all DMs blocked).</p>"
+    },
+    {
+      "id": "q4",
+      "questionNumber": 4,
+      "type": "MULTIPLE_CHOICE",
+      "question": "Why does the onboarding wizard generate a Gateway token even for local (loopback) connections?",
+      "questionHtml": "<p>Why does the onboarding wizard generate a Gateway token even for local (loopback) connections?</p>",
+      "answers": [
+        {"id": "q4_a", "text": "It's a bug that will be fixed in a future version", "textHtml": "<p>It's a bug that will be fixed in a future version</p>", "correct": false},
+        {"id": "q4_b", "text": "Without a token, any local process can connect to the Gateway", "textHtml": "<p>Without a token, any local process can connect to the Gateway</p>", "correct": true},
+        {"id": "q4_c", "text": "The token is required for model API authentication", "textHtml": "<p>The token is required for model API authentication</p>", "correct": false},
+        {"id": "q4_d", "text": "It's needed for WhatsApp to work", "textHtml": "<p>It's needed for WhatsApp to work</p>", "correct": false}
+      ],
+      "feedback": "The Gateway token prevents unauthorized local processes from connecting. Without it, any application on your machine could connect to the Gateway WebSocket and issue commands — including reading your files and sending messages.",
+      "feedbackHtml": "<p>The Gateway token prevents unauthorized local processes from connecting. Without it, any application on your machine could connect to the Gateway WebSocket and issue commands — including reading your files and sending messages.</p>"
+    },
+    {
+      "id": "q5",
+      "questionNumber": 5,
+      "type": "MATCHING",
+      "question": "Match each config section to what it controls:",
+      "questionHtml": "<p>Match each config section to what it controls:</p>",
+      "answers": [
+        {"id": "q5_a", "text": "agents.defaults.model", "textHtml": "<p><code>agents.defaults.model</code></p>", "matchText": "Which AI model the agent uses", "matchTextHtml": "<p>Which AI model the agent uses</p>", "correct": true},
+        {"id": "q5_b", "text": "channels.whatsapp.allowFrom", "textHtml": "<p><code>channels.whatsapp.allowFrom</code></p>", "matchText": "Who can DM the bot on WhatsApp", "matchTextHtml": "<p>Who can DM the bot on WhatsApp</p>", "correct": true},
+        {"id": "q5_c", "text": "gateway.auth.token", "textHtml": "<p><code>gateway.auth.token</code></p>", "matchText": "Authentication for WebSocket connections", "matchTextHtml": "<p>Authentication for WebSocket connections</p>", "correct": true},
+        {"id": "q5_d", "text": "session.reset", "textHtml": "<p><code>session.reset</code></p>", "matchText": "When conversations are cleared", "matchTextHtml": "<p>When conversations are cleared</p>", "correct": true}
+      ],
+      "feedback": "agents.defaults.model sets the AI model, channels.whatsapp.allowFrom controls DM access, gateway.auth.token authenticates WebSocket clients, and session.reset controls when conversation history is cleared.",
+      "feedbackHtml": "<p><code>agents.defaults.model</code> sets the AI model, <code>channels.whatsapp.allowFrom</code> controls DM access, <code>gateway.auth.token</code> authenticates WebSocket clients, and <code>session.reset</code> controls when conversation history is cleared.</p>"
+    },
+    {
+      "id": "q6",
+      "questionNumber": 6,
+      "type": "MULTIPLE_CHOICE",
+      "question": "What does 'config.patch' do differently from 'config.apply'?",
+      "questionHtml": "<p>What does <code>config.patch</code> do differently from <code>config.apply</code>?</p>",
+      "answers": [
+        {"id": "q6_a", "text": "config.patch merges partial updates; config.apply replaces the entire config", "textHtml": "<p><code>config.patch</code> merges partial updates; <code>config.apply</code> replaces the entire config</p>", "correct": true},
+        {"id": "q6_b", "text": "config.patch doesn't restart the Gateway; config.apply does", "textHtml": "<p><code>config.patch</code> doesn't restart; <code>config.apply</code> does</p>", "correct": false},
+        {"id": "q6_c", "text": "config.patch is for development only; config.apply is for production", "textHtml": "<p><code>config.patch</code> is for dev; <code>config.apply</code> is for production</p>", "correct": false},
+        {"id": "q6_d", "text": "They do the same thing", "textHtml": "<p>They do the same thing</p>", "correct": false}
+      ],
+      "feedback": "config.patch uses JSON merge-patch semantics to update only the keys you specify. config.apply replaces the entire config file. Both validate, write, and trigger a Gateway restart. Always prefer config.patch for partial updates.",
+      "feedbackHtml": "<p><code>config.patch</code> uses JSON merge-patch semantics to update only the keys you specify. <code>config.apply</code> replaces the entire config file. Both validate, write, and trigger a Gateway restart. Always prefer <code>config.patch</code> for partial updates.</p>"
+    }
+  ]
+}

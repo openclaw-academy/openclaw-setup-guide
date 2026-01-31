@@ -1,0 +1,98 @@
+{
+  "title": "Module 6 Quiz — Essential Tools",
+  "type": "quiz",
+  "passingScore": 70,
+  "questions": [
+    {
+      "id": "q1",
+      "questionNumber": 1,
+      "type": "MATCHING",
+      "question": "Match each tool to its purpose:",
+      "questionHtml": "<p>Match each tool to its purpose:</p>",
+      "answers": [
+        {"id": "q1_a", "text": "exec", "textHtml": "<p><code>exec</code></p>", "matchText": "Run shell commands", "matchTextHtml": "<p>Run shell commands</p>", "correct": true},
+        {"id": "q1_b", "text": "web_fetch", "textHtml": "<p><code>web_fetch</code></p>", "matchText": "Extract readable content from a URL", "matchTextHtml": "<p>Extract readable content from a URL</p>", "correct": true},
+        {"id": "q1_c", "text": "browser", "textHtml": "<p><code>browser</code></p>", "matchText": "Automate websites (click, type, screenshot)", "matchTextHtml": "<p>Automate websites (click, type, screenshot)</p>", "correct": true},
+        {"id": "q1_d", "text": "sessions_spawn", "textHtml": "<p><code>sessions_spawn</code></p>", "matchText": "Start a background sub-agent task", "matchTextHtml": "<p>Start a background sub-agent task</p>", "correct": true}
+      ],
+      "feedback": "exec runs shell commands, web_fetch extracts content from URLs, browser automates website interaction, and sessions_spawn starts background sub-agent tasks.",
+      "feedbackHtml": "<p><code>exec</code> runs shell commands, <code>web_fetch</code> extracts content from URLs, <code>browser</code> automates websites, and <code>sessions_spawn</code> starts background sub-agent tasks.</p>"
+    },
+    {
+      "id": "q2",
+      "questionNumber": 2,
+      "type": "MULTIPLE_CHOICE",
+      "question": "What tool profile should you use if you want only file and session tools, but no shell access?",
+      "questionHtml": "<p>What tool profile should you use if you want only file and session tools, but no shell access?</p>",
+      "answers": [
+        {"id": "q2_a", "text": "minimal", "textHtml": "<p><code>minimal</code></p>", "correct": false},
+        {"id": "q2_b", "text": "coding", "textHtml": "<p><code>coding</code></p>", "correct": false},
+        {"id": "q2_c", "text": "full", "textHtml": "<p><code>full</code></p>", "correct": false},
+        {"id": "q2_d", "text": "Custom allow/deny with group:fs and group:sessions", "textHtml": "<p>Custom allow/deny with <code>group:fs</code> and <code>group:sessions</code></p>", "correct": true}
+      ],
+      "feedback": "The 'coding' profile includes group:runtime (shell). For file + sessions without shell, use a custom policy: tools: { allow: [\"group:fs\", \"group:sessions\"], deny: [\"group:runtime\"] }",
+      "feedbackHtml": "<p>The <code>coding</code> profile includes <code>group:runtime</code> (shell). For file + sessions without shell, use a custom policy: <code>allow: [\"group:fs\", \"group:sessions\"], deny: [\"group:runtime\"]</code></p>"
+    },
+    {
+      "id": "q3",
+      "questionNumber": 3,
+      "type": "MULTIPLE_RESPONSE",
+      "question": "Select ALL that apply: Which tools are included in 'group:runtime'?",
+      "questionHtml": "<p>Select ALL that apply: Which tools are included in <code>group:runtime</code>?</p>",
+      "answers": [
+        {"id": "q3_a", "text": "exec", "textHtml": "<p><code>exec</code></p>", "correct": true},
+        {"id": "q3_b", "text": "bash", "textHtml": "<p><code>bash</code></p>", "correct": true},
+        {"id": "q3_c", "text": "process", "textHtml": "<p><code>process</code></p>", "correct": true},
+        {"id": "q3_d", "text": "read", "textHtml": "<p><code>read</code></p>", "correct": false},
+        {"id": "q3_e", "text": "browser", "textHtml": "<p><code>browser</code></p>", "correct": false}
+      ],
+      "feedback": "group:runtime includes exec, bash, and process — the shell execution tools. 'read' is in group:fs, and 'browser' is in group:ui.",
+      "feedbackHtml": "<p><code>group:runtime</code> includes <code>exec</code>, <code>bash</code>, and <code>process</code> — the shell execution tools. <code>read</code> is in <code>group:fs</code>, and <code>browser</code> is in <code>group:ui</code>.</p>"
+    },
+    {
+      "id": "q4",
+      "questionNumber": 4,
+      "type": "MULTIPLE_CHOICE",
+      "question": "What API key do you need for web_search to work?",
+      "questionHtml": "<p>What API key do you need for <code>web_search</code> to work?</p>",
+      "answers": [
+        {"id": "q4_a", "text": "Google Search API key", "textHtml": "<p>Google Search API key</p>", "correct": false},
+        {"id": "q4_b", "text": "Brave Search API key", "textHtml": "<p>Brave Search API key</p>", "correct": true},
+        {"id": "q4_c", "text": "OpenAI API key", "textHtml": "<p>OpenAI API key</p>", "correct": false},
+        {"id": "q4_d", "text": "No API key needed", "textHtml": "<p>No API key needed</p>", "correct": false}
+      ],
+      "feedback": "web_search uses the Brave Search API. Set the key via BRAVE_API_KEY environment variable or tools.web.search.apiKey in config. Free tier available at brave.com/search/api.",
+      "feedbackHtml": "<p><code>web_search</code> uses the Brave Search API. Set the key via <code>BRAVE_API_KEY</code> environment variable or <code>tools.web.search.apiKey</code> in config. Free tier available.</p>"
+    },
+    {
+      "id": "q5",
+      "questionNumber": 5,
+      "type": "MULTIPLE_CHOICE",
+      "question": "What's the typical workflow for browser automation?",
+      "questionHtml": "<p>What's the typical workflow for browser automation?</p>",
+      "answers": [
+        {"id": "q5_a", "text": "screenshot → click → verify", "textHtml": "<p>screenshot → click → verify</p>", "correct": false},
+        {"id": "q5_b", "text": "open → snapshot → act (click/type) → snapshot to verify", "textHtml": "<p>open → snapshot → act (click/type) → snapshot to verify</p>", "correct": true},
+        {"id": "q5_c", "text": "navigate → execute JavaScript → return", "textHtml": "<p>navigate → execute JavaScript → return</p>", "correct": false},
+        {"id": "q5_d", "text": "start → stop → start again", "textHtml": "<p>start → stop → start again</p>", "correct": false}
+      ],
+      "feedback": "Browser automation follows: open URL → snapshot (get element refs) → act (click/type using refs) → snapshot again to verify state. Screenshots are optional for visual confirmation.",
+      "feedbackHtml": "<p>Browser automation follows: open URL → snapshot (get element refs) → act (click/type using refs) → snapshot again to verify state. Screenshots are optional for visual confirmation.</p>"
+    },
+    {
+      "id": "q6",
+      "questionNumber": 6,
+      "type": "MULTIPLE_CHOICE",
+      "question": "Which tool has the highest security risk?",
+      "questionHtml": "<p>Which tool has the highest security risk?</p>",
+      "answers": [
+        {"id": "q6_a", "text": "read", "textHtml": "<p><code>read</code></p>", "correct": false},
+        {"id": "q6_b", "text": "web_search", "textHtml": "<p><code>web_search</code></p>", "correct": false},
+        {"id": "q6_c", "text": "exec", "textHtml": "<p><code>exec</code></p>", "correct": true},
+        {"id": "q6_d", "text": "memory_search", "textHtml": "<p><code>memory_search</code></p>", "correct": false}
+      ],
+      "feedback": "exec runs arbitrary shell commands as your user — it has full access to everything you can do from the terminal. It's marked as 🔴 Critical risk. Use allowlists and sandboxing for safety.",
+      "feedbackHtml": "<p><code>exec</code> runs arbitrary shell commands as your user — it has full access to everything you can do from the terminal. It's marked as 🔴 Critical risk. Use allowlists and sandboxing.</p>"
+    }
+  ]
+}

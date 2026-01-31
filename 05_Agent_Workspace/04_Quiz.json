@@ -1,0 +1,97 @@
+{
+  "title": "Module 5 Quiz — Agent Workspace",
+  "type": "quiz",
+  "passingScore": 70,
+  "questions": [
+    {
+      "id": "q1",
+      "questionNumber": 1,
+      "type": "MULTIPLE_CHOICE",
+      "question": "Which workspace file defines your agent's personality and tone?",
+      "questionHtml": "<p>Which workspace file defines your agent's personality and tone?</p>",
+      "answers": [
+        {"id": "q1_a", "text": "AGENTS.md", "textHtml": "<p><code>AGENTS.md</code></p>", "correct": false},
+        {"id": "q1_b", "text": "SOUL.md", "textHtml": "<p><code>SOUL.md</code></p>", "correct": true},
+        {"id": "q1_c", "text": "USER.md", "textHtml": "<p><code>USER.md</code></p>", "correct": false},
+        {"id": "q1_d", "text": "IDENTITY.md", "textHtml": "<p><code>IDENTITY.md</code></p>", "correct": false}
+      ],
+      "feedback": "SOUL.md defines the agent's persona, tone, and boundaries. AGENTS.md contains operating instructions, USER.md is about the user, and IDENTITY.md holds the agent's name/emoji/vibe.",
+      "feedbackHtml": "<p><code>SOUL.md</code> defines the agent's persona, tone, and boundaries. <code>AGENTS.md</code> contains operating instructions, <code>USER.md</code> is about the user, and <code>IDENTITY.md</code> holds the agent's name/emoji/vibe.</p>"
+    },
+    {
+      "id": "q2",
+      "questionNumber": 2,
+      "type": "MULTIPLE_CHOICE",
+      "question": "Why is MEMORY.md only loaded in the main, private session?",
+      "questionHtml": "<p>Why is <code>MEMORY.md</code> only loaded in the main, private session?</p>",
+      "answers": [
+        {"id": "q2_a", "text": "To save tokens in group chats", "textHtml": "<p>To save tokens in group chats</p>", "correct": false},
+        {"id": "q2_b", "text": "To prevent personal memory from leaking into group contexts", "textHtml": "<p>To prevent personal memory from leaking into group contexts</p>", "correct": true},
+        {"id": "q2_c", "text": "Group chats don't support memory", "textHtml": "<p>Group chats don't support memory</p>", "correct": false},
+        {"id": "q2_d", "text": "It's a technical limitation", "textHtml": "<p>It's a technical limitation</p>", "correct": false}
+      ],
+      "feedback": "MEMORY.md often contains personal information that shouldn't be shared in group chats. Loading it only in private DM sessions prevents your personal notes, preferences, and history from being visible to others in groups.",
+      "feedbackHtml": "<p><code>MEMORY.md</code> often contains personal information that shouldn't be shared in group chats. Loading it only in private DM sessions prevents your personal notes, preferences, and history from being visible to others.</p>"
+    },
+    {
+      "id": "q3",
+      "questionNumber": 3,
+      "type": "MULTIPLE_RESPONSE",
+      "question": "Select ALL that apply: Where are skills loaded from?",
+      "questionHtml": "<p>Select ALL that apply: Where are skills loaded from?</p>",
+      "answers": [
+        {"id": "q3_a", "text": "Bundled (shipped with OpenClaw)", "textHtml": "<p>Bundled (shipped with OpenClaw)</p>", "correct": true},
+        {"id": "q3_b", "text": "Managed (~/.openclaw/skills/)", "textHtml": "<p>Managed (<code>~/.openclaw/skills/</code>)</p>", "correct": true},
+        {"id": "q3_c", "text": "Workspace (<workspace>/skills/)", "textHtml": "<p>Workspace (<code>&lt;workspace&gt;/skills/</code>)</p>", "correct": true},
+        {"id": "q3_d", "text": "Downloaded at runtime from the cloud", "textHtml": "<p>Downloaded at runtime from the cloud</p>", "correct": false}
+      ],
+      "feedback": "Skills are loaded from three locations: Bundled (built into OpenClaw), Managed (~/.openclaw/skills/), and Workspace (<workspace>/skills/). Workspace skills take priority on name conflicts. Skills are not downloaded at runtime — they must be pre-installed.",
+      "feedbackHtml": "<p>Skills are loaded from three locations: Bundled, Managed (<code>~/.openclaw/skills/</code>), and Workspace (<code>&lt;workspace&gt;/skills/</code>). Workspace skills take priority on name conflicts.</p>"
+    },
+    {
+      "id": "q4",
+      "questionNumber": 4,
+      "type": "MATCHING",
+      "question": "Match each workspace file to its purpose:",
+      "questionHtml": "<p>Match each workspace file to its purpose:</p>",
+      "answers": [
+        {"id": "q4_a", "text": "AGENTS.md", "textHtml": "<p><code>AGENTS.md</code></p>", "matchText": "Operating instructions and rules", "matchTextHtml": "<p>Operating instructions and rules</p>", "correct": true},
+        {"id": "q4_b", "text": "HEARTBEAT.md", "textHtml": "<p><code>HEARTBEAT.md</code></p>", "matchText": "Periodic check-in checklist", "matchTextHtml": "<p>Periodic check-in checklist</p>", "correct": true},
+        {"id": "q4_c", "text": "TOOLS.md", "textHtml": "<p><code>TOOLS.md</code></p>", "matchText": "Notes about local tools and conventions", "matchTextHtml": "<p>Notes about local tools and conventions</p>", "correct": true},
+        {"id": "q4_d", "text": "BOOTSTRAP.md", "textHtml": "<p><code>BOOTSTRAP.md</code></p>", "matchText": "First-run ritual (deleted after)", "matchTextHtml": "<p>First-run ritual (deleted after)</p>", "correct": true}
+      ],
+      "feedback": "AGENTS.md contains operating rules, HEARTBEAT.md is a checklist for periodic check-ins, TOOLS.md documents your local tool setup, and BOOTSTRAP.md is the one-time first-run ritual that gets deleted after completion.",
+      "feedbackHtml": "<p><code>AGENTS.md</code> contains operating rules, <code>HEARTBEAT.md</code> is for periodic check-ins, <code>TOOLS.md</code> documents your local tools, and <code>BOOTSTRAP.md</code> is the one-time first-run ritual.</p>"
+    },
+    {
+      "id": "q5",
+      "questionNumber": 5,
+      "type": "MULTIPLE_CHOICE",
+      "question": "What's the difference between skills and plugins?",
+      "questionHtml": "<p>What's the difference between skills and plugins?</p>",
+      "answers": [
+        {"id": "q5_a", "text": "Skills add new tools; plugins are just documentation", "textHtml": "<p>Skills add new tools; plugins are just documentation</p>", "correct": false},
+        {"id": "q5_b", "text": "Skills are markdown instructions; plugins are code that adds new functionality", "textHtml": "<p>Skills are markdown instructions; plugins are code that adds new functionality</p>", "correct": true},
+        {"id": "q5_c", "text": "Skills are official; plugins are community-made", "textHtml": "<p>Skills are official; plugins are community-made</p>", "correct": false},
+        {"id": "q5_d", "text": "They're the same thing with different names", "textHtml": "<p>They're the same thing with different names</p>", "correct": false}
+      ],
+      "feedback": "Skills are markdown files that teach the agent how to use existing tools for specific workflows. Plugins are JavaScript/TypeScript code that add actual new functionality — new tools, channels, or capabilities.",
+      "feedbackHtml": "<p>Skills are markdown files that teach the agent how to use existing tools. Plugins are code that add actual new functionality — new tools, channels, or capabilities.</p>"
+    },
+    {
+      "id": "q6",
+      "questionNumber": 6,
+      "type": "MULTIPLE_CHOICE",
+      "question": "What happens when a session nears its context limit?",
+      "questionHtml": "<p>What happens when a session nears its context limit?</p>",
+      "answers": [
+        {"id": "q6_a", "text": "The session ends and a new one starts", "textHtml": "<p>The session ends and a new one starts</p>", "correct": false},
+        {"id": "q6_b", "text": "A silent memory flush prompts the agent to save important info, then the session compacts", "textHtml": "<p>A silent memory flush prompts the agent to save important info, then the session compacts</p>", "correct": true},
+        {"id": "q6_c", "text": "Old messages are deleted immediately", "textHtml": "<p>Old messages are deleted immediately</p>", "correct": false},
+        {"id": "q6_d", "text": "The agent stops responding until you reset", "textHtml": "<p>The agent stops responding until you reset</p>", "correct": false}
+      ],
+      "feedback": "When approaching the context limit, OpenClaw triggers a silent memory flush — the agent is prompted to write important info to memory files. Then the session compacts (summarizes) to make room for new conversation.",
+      "feedbackHtml": "<p>When approaching the context limit, OpenClaw triggers a silent memory flush — the agent writes important info to memory files. Then the session compacts (summarizes) to make room for new conversation.</p>"
+    }
+  ]
+}

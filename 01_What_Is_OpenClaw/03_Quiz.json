@@ -1,0 +1,385 @@
+{
+  "title": "Module 1 Quiz: Understanding OpenClaw",
+  "type": "quiz",
+  "passingScore": 70,
+  "questions": [
+    {
+      "id": "q1",
+      "questionNumber": 1,
+      "type": "MULTIPLE_CHOICE",
+      "question": "What is the primary role of the OpenClaw Gateway?",
+      "questionHtml": "<p>What is the primary role of the OpenClaw Gateway?</p>",
+      "answers": [
+        {
+          "id": "q1_a",
+          "text": "It hosts the AI model locally on your machine",
+          "textHtml": "<p>It hosts the AI model locally on your machine</p>",
+          "correct": false
+        },
+        {
+          "id": "q1_b",
+          "text": "It connects messaging platforms to AI agents and manages sessions",
+          "textHtml": "<p>It connects messaging platforms to AI agents and manages sessions</p>",
+          "correct": true
+        },
+        {
+          "id": "q1_c",
+          "text": "It provides a web interface for chatting with Claude",
+          "textHtml": "<p>It provides a web interface for chatting with Claude</p>",
+          "correct": false
+        },
+        {
+          "id": "q1_d",
+          "text": "It replaces the need for API keys from Anthropic or OpenAI",
+          "textHtml": "<p>It replaces the need for API keys from Anthropic or OpenAI</p>",
+          "correct": false
+        }
+      ],
+      "feedback": "The Gateway is a hub that connects messaging platforms (WhatsApp/Telegram/Discord) to AI agents. It manages channel connections, routes messages, and maintains session state. You still need API keys for the actual AI models.",
+      "feedbackHtml": "<p>The Gateway is a hub that connects messaging platforms (WhatsApp/Telegram/Discord) to AI agents. It manages channel connections, routes messages, and maintains session state. You still need API keys for the actual AI models.</p>"
+    },
+    {
+      "id": "q2",
+      "questionNumber": 2,
+      "type": "MULTIPLE_RESPONSE",
+      "question": "Select ALL that apply: Which of the following are stored in the agent workspace (~/.openclaw/workspace)?",
+      "questionHtml": "<p>Select ALL that apply: Which of the following are stored in the agent workspace (<code>~/.openclaw/workspace</code>)?</p>",
+      "answers": [
+        {
+          "id": "q2_a",
+          "text": "SOUL.md - agent personality and tone",
+          "textHtml": "<p>SOUL.md - agent personality and tone</p>",
+          "correct": true
+        },
+        {
+          "id": "q2_b",
+          "text": "openclaw.json - system configuration",
+          "textHtml": "<p>openclaw.json - system configuration</p>",
+          "correct": false
+        },
+        {
+          "id": "q2_c",
+          "text": "memory/ - daily memory logs",
+          "textHtml": "<p>memory/ - daily memory logs</p>",
+          "correct": true
+        },
+        {
+          "id": "q2_d",
+          "text": "WhatsApp credentials and session data",
+          "textHtml": "<p>WhatsApp credentials and session data</p>",
+          "correct": false
+        },
+        {
+          "id": "q2_e",
+          "text": "AGENTS.md - operating instructions",
+          "textHtml": "<p>AGENTS.md - operating instructions</p>",
+          "correct": true
+        }
+      ],
+      "feedback": "The workspace contains personality files (SOUL.md, AGENTS.md, USER.md), memory logs, and skills. Config (openclaw.json) and credentials live in ~/.openclaw/ (separate from the workspace).",
+      "feedbackHtml": "<p>The workspace contains personality files (SOUL.md, AGENTS.md, USER.md), memory logs, and skills. Config (openclaw.json) and credentials live in <code>~/.openclaw/</code> (separate from the workspace).</p>"
+    },
+    {
+      "id": "q3",
+      "questionNumber": 3,
+      "type": "MATCHING",
+      "question": "Match each OpenClaw component to its purpose:",
+      "questionHtml": "<p>Match each OpenClaw component to its purpose:</p>",
+      "answers": [
+        {
+          "id": "q3_a",
+          "text": "Channel",
+          "textHtml": "<p>Channel</p>",
+          "matchText": "Protocol adapter connecting to WhatsApp/Telegram/Discord",
+          "matchTextHtml": "<p>Protocol adapter connecting to WhatsApp/Telegram/Discord</p>",
+          "correct": true
+        },
+        {
+          "id": "q3_b",
+          "text": "Session",
+          "textHtml": "<p>Session</p>",
+          "matchText": "Conversation thread storing message history",
+          "matchTextHtml": "<p>Conversation thread storing message history</p>",
+          "correct": true
+        },
+        {
+          "id": "q3_c",
+          "text": "Tool",
+          "textHtml": "<p>Tool</p>",
+          "matchText": "Capability the agent can invoke (browser, exec, files)",
+          "matchTextHtml": "<p>Capability the agent can invoke (browser, exec, files)</p>",
+          "correct": true
+        },
+        {
+          "id": "q3_d",
+          "text": "Workspace",
+          "textHtml": "<p>Workspace</p>",
+          "matchText": "Agent's home folder with personality files and memory",
+          "matchTextHtml": "<p>Agent's home folder with personality files and memory</p>",
+          "correct": true
+        }
+      ],
+      "feedback": "Channels connect platforms, sessions store conversations, tools provide capabilities, and the workspace is the agent's home. Understanding these components helps you troubleshoot and customize OpenClaw.",
+      "feedbackHtml": "<p>Channels connect platforms, sessions store conversations, tools provide capabilities, and the workspace is the agent's home. Understanding these components helps you troubleshoot and customize OpenClaw.</p>"
+    },
+    {
+      "id": "q4",
+      "questionNumber": 4,
+      "type": "MULTIPLE_CHOICE",
+      "question": "By default, where does the Gateway WebSocket server bind?",
+      "questionHtml": "<p>By default, where does the Gateway WebSocket server bind?</p>",
+      "answers": [
+        {
+          "id": "q4_a",
+          "text": "0.0.0.0:18789 (all interfaces)",
+          "textHtml": "<p>0.0.0.0:18789 (all interfaces)</p>",
+          "correct": false
+        },
+        {
+          "id": "q4_b",
+          "text": "127.0.0.1:18789 (localhost only)",
+          "textHtml": "<p>127.0.0.1:18789 (localhost only)</p>",
+          "correct": true
+        },
+        {
+          "id": "q4_c",
+          "text": "Your Tailscale IP on port 18789",
+          "textHtml": "<p>Your Tailscale IP on port 18789</p>",
+          "correct": false
+        },
+        {
+          "id": "q4_d",
+          "text": "Your public IP on port 443",
+          "textHtml": "<p>Your public IP on port 443</p>",
+          "correct": false
+        }
+      ],
+      "feedback": "The Gateway defaults to 127.0.0.1:18789 (loopback/localhost) for security. Only processes on the same machine can connect. For remote access, you must explicitly bind to a different interface (e.g., --bind tailnet).",
+      "feedbackHtml": "<p>The Gateway defaults to <code>127.0.0.1:18789</code> (loopback/localhost) for security. Only processes on the same machine can connect. For remote access, you must explicitly bind to a different interface (e.g., <code>--bind tailnet</code>).</p>"
+    },
+    {
+      "id": "q5",
+      "questionNumber": 5,
+      "type": "MULTIPLE_CHOICE",
+      "question": "What happens to direct messages (DMs) from different channels by default?",
+      "questionHtml": "<p>What happens to direct messages (DMs) from different channels by default?</p>",
+      "answers": [
+        {
+          "id": "q5_a",
+          "text": "Each channel gets a separate isolated session",
+          "textHtml": "<p>Each channel gets a separate isolated session</p>",
+          "correct": false
+        },
+        {
+          "id": "q5_b",
+          "text": "They share a single 'main' session with combined history",
+          "textHtml": "<p>They share a single 'main' session with combined history</p>",
+          "correct": true
+        },
+        {
+          "id": "q5_c",
+          "text": "Only the first channel is remembered, others start fresh",
+          "textHtml": "<p>Only the first channel is remembered, others start fresh</p>",
+          "correct": false
+        },
+        {
+          "id": "q5_d",
+          "text": "DMs are rejected unless you configure routing rules",
+          "textHtml": "<p>DMs are rejected unless you configure routing rules</p>",
+          "correct": false
+        }
+      ],
+      "feedback": "Direct messages from all channels collapse into a shared 'main' session by default. If you message from WhatsApp and Telegram, the agent remembers both conversations in the same context. Group chats are isolated.",
+      "feedbackHtml": "<p>Direct messages from all channels collapse into a shared 'main' session by default. If you message from WhatsApp and Telegram, the agent remembers both conversations in the same context. Group chats are isolated.</p>"
+    },
+    {
+      "id": "q6",
+      "questionNumber": 6,
+      "type": "MULTIPLE_RESPONSE",
+      "question": "Select ALL that apply: What does OpenClaw do when a message arrives?",
+      "questionHtml": "<p>Select ALL that apply: What does OpenClaw do when a message arrives?</p>",
+      "answers": [
+        {
+          "id": "q6_a",
+          "text": "Checks DM policy to see if the sender is allowed",
+          "textHtml": "<p>Checks DM policy to see if the sender is allowed</p>",
+          "correct": true
+        },
+        {
+          "id": "q6_b",
+          "text": "Loads workspace files (SOUL.md, AGENTS.md, etc.)",
+          "textHtml": "<p>Loads workspace files (SOUL.md, AGENTS.md, etc.)</p>",
+          "correct": true
+        },
+        {
+          "id": "q6_c",
+          "text": "Sends the message to all configured agents simultaneously",
+          "textHtml": "<p>Sends the message to all configured agents simultaneously</p>",
+          "correct": false
+        },
+        {
+          "id": "q6_d",
+          "text": "Routes the message to the appropriate agent based on rules",
+          "textHtml": "<p>Routes the message to the appropriate agent based on rules</p>",
+          "correct": true
+        },
+        {
+          "id": "q6_e",
+          "text": "Retrieves session history and adds it to context",
+          "textHtml": "<p>Retrieves session history and adds it to context</p>",
+          "correct": true
+        }
+      ],
+      "feedback": "OpenClaw checks DM policy/pairing, routes to the correct agent, loads the workspace, retrieves session history, then sends everything to the AI model. Messages go to ONE agent, not all agents.",
+      "feedbackHtml": "<p>OpenClaw checks DM policy/pairing, routes to the correct agent, loads the workspace, retrieves session history, then sends everything to the AI model. Messages go to ONE agent, not all agents.</p>"
+    },
+    {
+      "id": "q7",
+      "questionNumber": 7,
+      "type": "MULTIPLE_CHOICE",
+      "question": "Which tool poses the HIGHEST security risk if unrestricted?",
+      "questionHtml": "<p>Which tool poses the HIGHEST security risk if unrestricted?</p>",
+      "answers": [
+        {
+          "id": "q7_a",
+          "text": "web_search - queries Brave API for search results",
+          "textHtml": "<p>web_search - queries Brave API for search results</p>",
+          "correct": false
+        },
+        {
+          "id": "q7_b",
+          "text": "read - reads file contents from the workspace",
+          "textHtml": "<p>read - reads file contents from the workspace</p>",
+          "correct": false
+        },
+        {
+          "id": "q7_c",
+          "text": "exec - runs arbitrary shell commands",
+          "textHtml": "<p>exec - runs arbitrary shell commands</p>",
+          "correct": true
+        },
+        {
+          "id": "q7_d",
+          "text": "browser - takes screenshots and navigates web pages",
+          "textHtml": "<p>browser - takes screenshots and navigates web pages</p>",
+          "correct": false
+        }
+      ],
+      "feedback": "The exec tool can run ANY shell command, including rm -rf, curl malicious scripts, exfiltrate data, etc. It's the most dangerous tool and should be sandboxed or restricted. This is why Course 2 (Security Hardening) focuses heavily on sandboxing exec.",
+      "feedbackHtml": "<p>The <code>exec</code> tool can run ANY shell command, including <code>rm -rf</code>, <code>curl</code> malicious scripts, exfiltrate data, etc. It's the most dangerous tool and should be sandboxed or restricted. This is why Course 2 (Security Hardening) focuses heavily on sandboxing exec.</p>"
+    },
+    {
+      "id": "q8",
+      "questionNumber": 8,
+      "type": "MULTIPLE_CHOICE",
+      "question": "What is the recommended way to back up your OpenClaw workspace?",
+      "questionHtml": "<p>What is the recommended way to back up your OpenClaw workspace?</p>",
+      "answers": [
+        {
+          "id": "q8_a",
+          "text": "Export openclaw.json to Dropbox every week",
+          "textHtml": "<p>Export openclaw.json to Dropbox every week</p>",
+          "correct": false
+        },
+        {
+          "id": "q8_b",
+          "text": "Use a private git repository for version control",
+          "textHtml": "<p>Use a private git repository for version control</p>",
+          "correct": true
+        },
+        {
+          "id": "q8_c",
+          "text": "Copy ~/.openclaw/ to an external hard drive monthly",
+          "textHtml": "<p>Copy ~/.openclaw/ to an external hard drive monthly</p>",
+          "correct": false
+        },
+        {
+          "id": "q8_d",
+          "text": "OpenClaw automatically backs up to the cloud",
+          "textHtml": "<p>OpenClaw automatically backs up to the cloud</p>",
+          "correct": false
+        }
+      ],
+      "feedback": "The workspace should be a private git repository. This gives you version control, history, and easy recovery. NEVER commit credentials or secrets — those live in ~/.openclaw/credentials/ (separate from workspace). openclaw.json should be backed up separately and encrypted.",
+      "feedbackHtml": "<p>The workspace should be a <strong>private git repository</strong>. This gives you version control, history, and easy recovery. NEVER commit credentials or secrets — those live in <code>~/.openclaw/credentials/</code> (separate from workspace). <code>openclaw.json</code> should be backed up separately and encrypted.</p>"
+    },
+    {
+      "id": "q9",
+      "questionNumber": 9,
+      "type": "MATCHING",
+      "question": "Match each file location to what it stores:",
+      "questionHtml": "<p>Match each file location to what it stores:</p>",
+      "answers": [
+        {
+          "id": "q9_a",
+          "text": "~/.openclaw/openclaw.json",
+          "textHtml": "<p><code>~/.openclaw/openclaw.json</code></p>",
+          "matchText": "System configuration and settings",
+          "matchTextHtml": "<p>System configuration and settings</p>",
+          "correct": true
+        },
+        {
+          "id": "q9_b",
+          "text": "~/.openclaw/credentials/",
+          "textHtml": "<p><code>~/.openclaw/credentials/</code></p>",
+          "matchText": "Channel authentication and secrets",
+          "matchTextHtml": "<p>Channel authentication and secrets</p>",
+          "correct": true
+        },
+        {
+          "id": "q9_c",
+          "text": "~/.openclaw/workspace/",
+          "textHtml": "<p><code>~/.openclaw/workspace/</code></p>",
+          "matchText": "Agent personality files and memory",
+          "matchTextHtml": "<p>Agent personality files and memory</p>",
+          "correct": true
+        },
+        {
+          "id": "q9_d",
+          "text": "~/.openclaw/agents/main/sessions/",
+          "textHtml": "<p><code>~/.openclaw/agents/main/sessions/</code></p>",
+          "matchText": "Conversation transcripts and history",
+          "matchTextHtml": "<p>Conversation transcripts and history</p>",
+          "correct": true
+        }
+      ],
+      "feedback": "Understanding where things live helps with backups and troubleshooting. Config is separate from credentials, which is separate from workspace, which is separate from sessions. Each has a different purpose and backup strategy.",
+      "feedbackHtml": "<p>Understanding where things live helps with backups and troubleshooting. Config is separate from credentials, which is separate from workspace, which is separate from sessions. Each has a different purpose and backup strategy.</p>"
+    },
+    {
+      "id": "q10",
+      "questionNumber": 10,
+      "type": "MULTIPLE_CHOICE",
+      "question": "What is the default DM policy in OpenClaw?",
+      "questionHtml": "<p>What is the default DM policy in OpenClaw?</p>",
+      "answers": [
+        {
+          "id": "q10_a",
+          "text": "open - anyone can message the agent",
+          "textHtml": "<p>open - anyone can message the agent</p>",
+          "correct": false
+        },
+        {
+          "id": "q10_b",
+          "text": "pairing - unknown senders get a code to approve",
+          "textHtml": "<p>pairing - unknown senders get a code to approve</p>",
+          "correct": true
+        },
+        {
+          "id": "q10_c",
+          "text": "allowlist - only pre-configured numbers can message",
+          "textHtml": "<p>allowlist - only pre-configured numbers can message</p>",
+          "correct": false
+        },
+        {
+          "id": "q10_d",
+          "text": "deny - all DMs are rejected by default",
+          "textHtml": "<p>deny - all DMs are rejected by default</p>",
+          "correct": false
+        }
+      ],
+      "feedback": "The default DM policy is 'pairing'. When an unknown sender messages your agent, they receive a pairing code. You must approve it with 'openclaw pairing approve <channel> <code>' before the agent will respond. This prevents strangers from using your agent and API credits.",
+      "feedbackHtml": "<p>The default DM policy is <strong>pairing</strong>. When an unknown sender messages your agent, they receive a pairing code. You must approve it with <code>openclaw pairing approve &lt;channel&gt; &lt;code&gt;</code> before the agent will respond. This prevents strangers from using your agent and API credits.</p>"
+    }
+  ]
+}

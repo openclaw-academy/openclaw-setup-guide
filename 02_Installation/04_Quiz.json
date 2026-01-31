@@ -1,0 +1,98 @@
+{
+  "title": "Module 2 Quiz — Installation",
+  "type": "quiz",
+  "passingScore": 70,
+  "questions": [
+    {
+      "id": "q1",
+      "questionNumber": 1,
+      "type": "MULTIPLE_CHOICE",
+      "question": "What is the minimum Node.js version required for OpenClaw?",
+      "questionHtml": "<p>What is the minimum Node.js version required for OpenClaw?</p>",
+      "answers": [
+        {"id": "q1_a", "text": "Node 18", "textHtml": "<p>Node 18</p>", "correct": false},
+        {"id": "q1_b", "text": "Node 20", "textHtml": "<p>Node 20</p>", "correct": false},
+        {"id": "q1_c", "text": "Node 22", "textHtml": "<p>Node 22</p>", "correct": true},
+        {"id": "q1_d", "text": "Node 16", "textHtml": "<p>Node 16</p>", "correct": false}
+      ],
+      "feedback": "OpenClaw requires Node.js version 22 or higher. The installer script handles this automatically on macOS (via Homebrew) and Linux (via NodeSource).",
+      "feedbackHtml": "<p>OpenClaw requires Node.js version 22 or higher. The installer script handles this automatically on macOS (via Homebrew) and Linux (via NodeSource).</p>"
+    },
+    {
+      "id": "q2",
+      "questionNumber": 2,
+      "type": "MULTIPLE_CHOICE",
+      "question": "Which command runs the OpenClaw onboarding wizard with daemon installation?",
+      "questionHtml": "<p>Which command runs the OpenClaw onboarding wizard with daemon installation?</p>",
+      "answers": [
+        {"id": "q2_a", "text": "openclaw setup --daemon", "textHtml": "<p><code>openclaw setup --daemon</code></p>", "correct": false},
+        {"id": "q2_b", "text": "openclaw onboard --install-daemon", "textHtml": "<p><code>openclaw onboard --install-daemon</code></p>", "correct": true},
+        {"id": "q2_c", "text": "openclaw install --service", "textHtml": "<p><code>openclaw install --service</code></p>", "correct": false},
+        {"id": "q2_d", "text": "openclaw init --background", "textHtml": "<p><code>openclaw init --background</code></p>", "correct": false}
+      ],
+      "feedback": "The command is 'openclaw onboard --install-daemon'. The --install-daemon flag sets up a launchd (macOS) or systemd (Linux) service for automatic startup.",
+      "feedbackHtml": "<p>The command is <code>openclaw onboard --install-daemon</code>. The <code>--install-daemon</code> flag sets up a launchd (macOS) or systemd (Linux) service for automatic startup.</p>"
+    },
+    {
+      "id": "q3",
+      "questionNumber": 3,
+      "type": "MULTIPLE_RESPONSE",
+      "question": "Select ALL that apply: Which commands help verify your OpenClaw installation?",
+      "questionHtml": "<p>Select ALL that apply: Which commands help verify your OpenClaw installation?</p>",
+      "answers": [
+        {"id": "q3_a", "text": "openclaw doctor", "textHtml": "<p><code>openclaw doctor</code></p>", "correct": true},
+        {"id": "q3_b", "text": "openclaw status", "textHtml": "<p><code>openclaw status</code></p>", "correct": true},
+        {"id": "q3_c", "text": "openclaw health", "textHtml": "<p><code>openclaw health</code></p>", "correct": true},
+        {"id": "q3_d", "text": "openclaw verify", "textHtml": "<p><code>openclaw verify</code></p>", "correct": false},
+        {"id": "q3_e", "text": "openclaw security audit --deep", "textHtml": "<p><code>openclaw security audit --deep</code></p>", "correct": true}
+      ],
+      "feedback": "All four valid commands help verify your installation: 'doctor' checks setup health, 'status' shows running state, 'health' probes the gateway, and 'security audit --deep' does a comprehensive security check. There is no 'openclaw verify' command.",
+      "feedbackHtml": "<p>All four valid commands help verify your installation: <code>doctor</code> checks setup health, <code>status</code> shows running state, <code>health</code> probes the gateway, and <code>security audit --deep</code> does a comprehensive security check. There is no <code>openclaw verify</code> command.</p>"
+    },
+    {
+      "id": "q4",
+      "questionNumber": 4,
+      "type": "MULTIPLE_CHOICE",
+      "question": "Why should you NOT use Bun as your Node runtime for OpenClaw?",
+      "questionHtml": "<p>Why should you NOT use Bun as your Node runtime for OpenClaw?</p>",
+      "answers": [
+        {"id": "q4_a", "text": "Bun is slower than Node.js", "textHtml": "<p>Bun is slower than Node.js</p>", "correct": false},
+        {"id": "q4_b", "text": "Bun has known issues with WhatsApp and Telegram channels", "textHtml": "<p>Bun has known issues with WhatsApp and Telegram channels</p>", "correct": true},
+        {"id": "q4_c", "text": "Bun doesn't support WebSockets", "textHtml": "<p>Bun doesn't support WebSockets</p>", "correct": false},
+        {"id": "q4_d", "text": "Bun is not open source", "textHtml": "<p>Bun is not open source</p>", "correct": false}
+      ],
+      "feedback": "Bun has known compatibility issues with WhatsApp (Baileys) and Telegram (grammY) channels. If you need these channels, always run the Gateway with Node.js.",
+      "feedbackHtml": "<p>Bun has known compatibility issues with WhatsApp (Baileys) and Telegram (grammY) channels. If you need these channels, always run the Gateway with Node.js.</p>"
+    },
+    {
+      "id": "q5",
+      "questionNumber": 5,
+      "type": "MULTIPLE_CHOICE",
+      "question": "What is the fastest way to chat with your OpenClaw agent after installation?",
+      "questionHtml": "<p>What is the fastest way to chat with your OpenClaw agent after installation?</p>",
+      "answers": [
+        {"id": "q5_a", "text": "Set up WhatsApp first", "textHtml": "<p>Set up WhatsApp first</p>", "correct": false},
+        {"id": "q5_b", "text": "Open the Control UI at http://127.0.0.1:18789/", "textHtml": "<p>Open the Control UI at <code>http://127.0.0.1:18789/</code></p>", "correct": true},
+        {"id": "q5_c", "text": "Create a Telegram bot", "textHtml": "<p>Create a Telegram bot</p>", "correct": false},
+        {"id": "q5_d", "text": "Use the openclaw chat command", "textHtml": "<p>Use the <code>openclaw chat</code> command</p>", "correct": false}
+      ],
+      "feedback": "The built-in Control UI (web chat) works with zero channel configuration. Just open http://127.0.0.1:18789/ in your browser. You can also run 'openclaw dashboard' to open it automatically.",
+      "feedbackHtml": "<p>The built-in Control UI (web chat) works with zero channel configuration. Just open <code>http://127.0.0.1:18789/</code> in your browser. You can also run <code>openclaw dashboard</code> to open it automatically.</p>"
+    },
+    {
+      "id": "q6",
+      "questionNumber": 6,
+      "type": "MATCHING",
+      "question": "Match each installation method to its use case:",
+      "questionHtml": "<p>Match each installation method to its use case:</p>",
+      "answers": [
+        {"id": "q6_a", "text": "Installer script (curl)", "textHtml": "<p>Installer script (curl)</p>", "matchText": "Fastest setup for most users", "matchTextHtml": "<p>Fastest setup for most users</p>", "correct": true},
+        {"id": "q6_b", "text": "npm install -g", "textHtml": "<p><code>npm install -g</code></p>", "matchText": "When you already have Node.js 22+", "matchTextHtml": "<p>When you already have Node.js 22+</p>", "correct": true},
+        {"id": "q6_c", "text": "Git clone + pnpm build", "textHtml": "<p>Git clone + pnpm build</p>", "matchText": "For developers hacking on OpenClaw", "matchTextHtml": "<p>For developers hacking on OpenClaw</p>", "correct": true},
+        {"id": "q6_d", "text": "Docker", "textHtml": "<p>Docker</p>", "matchText": "Containerised or isolated deployments", "matchTextHtml": "<p>Containerised or isolated deployments</p>", "correct": true}
+      ],
+      "feedback": "The installer script is best for most users (handles Node.js automatically). npm/pnpm is for those with Node.js already installed. Source builds are for developers. Docker is for containerised deployments.",
+      "feedbackHtml": "<p>The installer script is best for most users (handles Node.js automatically). npm/pnpm is for those with Node.js already installed. Source builds are for developers. Docker is for containerised deployments.</p>"
+    }
+  ]
+}

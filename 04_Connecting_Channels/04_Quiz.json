@@ -1,0 +1,98 @@
+{
+  "title": "Module 4 Quiz — Connecting Channels",
+  "type": "quiz",
+  "passingScore": 70,
+  "questions": [
+    {
+      "id": "q1",
+      "questionNumber": 1,
+      "type": "MULTIPLE_CHOICE",
+      "question": "How do you link WhatsApp to OpenClaw?",
+      "questionHtml": "<p>How do you link WhatsApp to OpenClaw?</p>",
+      "answers": [
+        {"id": "q1_a", "text": "Paste a WhatsApp API key into the config", "textHtml": "<p>Paste a WhatsApp API key into the config</p>", "correct": false},
+        {"id": "q1_b", "text": "Scan a QR code via Settings → Linked Devices on your phone", "textHtml": "<p>Scan a QR code via Settings → Linked Devices on your phone</p>", "correct": true},
+        {"id": "q1_c", "text": "Enter your phone number and receive an SMS code", "textHtml": "<p>Enter your phone number and receive an SMS code</p>", "correct": false},
+        {"id": "q1_d", "text": "Create a WhatsApp Business account", "textHtml": "<p>Create a WhatsApp Business account</p>", "correct": false}
+      ],
+      "feedback": "WhatsApp uses Baileys (web client) and requires QR code scanning via WhatsApp → Settings → Linked Devices. This uses one of your linked device slots (max 4). Run 'openclaw channels login' to display the QR code.",
+      "feedbackHtml": "<p>WhatsApp uses Baileys (web client) and requires QR code scanning via WhatsApp → Settings → Linked Devices. Run <code>openclaw channels login</code> to display the QR code.</p>"
+    },
+    {
+      "id": "q2",
+      "questionNumber": 2,
+      "type": "MULTIPLE_CHOICE",
+      "question": "Which channel is the easiest to set up for the first time?",
+      "questionHtml": "<p>Which channel is the easiest to set up for the first time?</p>",
+      "answers": [
+        {"id": "q2_a", "text": "WhatsApp", "textHtml": "<p>WhatsApp</p>", "correct": false},
+        {"id": "q2_b", "text": "Telegram", "textHtml": "<p>Telegram</p>", "correct": true},
+        {"id": "q2_c", "text": "Discord", "textHtml": "<p>Discord</p>", "correct": false},
+        {"id": "q2_d", "text": "Slack", "textHtml": "<p>Slack</p>", "correct": false}
+      ],
+      "feedback": "Telegram is the simplest: create a bot via @BotFather, get a token, paste it into the config. Discord requires an application setup + permissions + invite. Slack needs both a bot token and app token with Socket Mode.",
+      "feedbackHtml": "<p>Telegram is the simplest: create a bot via @BotFather, get a token, paste it into the config. WhatsApp requires QR pairing. Discord and Slack require multi-step app configuration.</p>"
+    },
+    {
+      "id": "q3",
+      "questionNumber": 3,
+      "type": "MULTIPLE_RESPONSE",
+      "question": "Select ALL that apply: Which channels support both DMs and group messages?",
+      "questionHtml": "<p>Select ALL that apply: Which channels support both DMs and group messages?</p>",
+      "answers": [
+        {"id": "q3_a", "text": "WhatsApp", "textHtml": "<p>WhatsApp</p>", "correct": true},
+        {"id": "q3_b", "text": "Telegram", "textHtml": "<p>Telegram</p>", "correct": true},
+        {"id": "q3_c", "text": "Discord", "textHtml": "<p>Discord</p>", "correct": true},
+        {"id": "q3_d", "text": "Slack", "textHtml": "<p>Slack</p>", "correct": true},
+        {"id": "q3_e", "text": "WebChat (Control UI)", "textHtml": "<p>WebChat (Control UI)</p>", "correct": false}
+      ],
+      "feedback": "WhatsApp, Telegram, Discord, and Slack all support both DMs and group messages. The built-in WebChat (Control UI) only supports direct conversations.",
+      "feedbackHtml": "<p>WhatsApp, Telegram, Discord, and Slack all support both DMs and group messages. The built-in WebChat (Control UI) only supports direct conversations.</p>"
+    },
+    {
+      "id": "q4",
+      "questionNumber": 4,
+      "type": "MULTIPLE_CHOICE",
+      "question": "What does 'self-chat mode' mean in WhatsApp?",
+      "questionHtml": "<p>What does 'self-chat mode' mean in WhatsApp?</p>",
+      "answers": [
+        {"id": "q4_a", "text": "The bot talks to itself in a loop", "textHtml": "<p>The bot talks to itself in a loop</p>", "correct": false},
+        {"id": "q4_b", "text": "Your own phone number is in allowFrom, so messages from your number act as commands", "textHtml": "<p>Your own phone number is in <code>allowFrom</code>, so messages from your number act as commands</p>", "correct": true},
+        {"id": "q4_c", "text": "The bot doesn't respond to anyone else", "textHtml": "<p>The bot doesn't respond to anyone else</p>", "correct": false},
+        {"id": "q4_d", "text": "The bot uses your phone to send messages", "textHtml": "<p>The bot uses your phone to send messages</p>", "correct": false}
+      ],
+      "feedback": "Self-chat mode is activated when your own phone number is in channels.whatsapp.allowFrom. In this mode, native @mentions in groups are ignored (prevents responding to casual mentions), and only text-based mentionPatterns trigger responses.",
+      "feedbackHtml": "<p>Self-chat mode is activated when your own phone number is in <code>allowFrom</code>. Native @mentions in groups are ignored, and only text-based <code>mentionPatterns</code> trigger responses.</p>"
+    },
+    {
+      "id": "q5",
+      "questionNumber": 5,
+      "type": "MATCHING",
+      "question": "Match each channel to its authentication method:",
+      "questionHtml": "<p>Match each channel to its authentication method:</p>",
+      "answers": [
+        {"id": "q5_a", "text": "WhatsApp", "textHtml": "<p>WhatsApp</p>", "matchText": "QR code scan (Linked Devices)", "matchTextHtml": "<p>QR code scan (Linked Devices)</p>", "correct": true},
+        {"id": "q5_b", "text": "Telegram", "textHtml": "<p>Telegram</p>", "matchText": "Bot token from @BotFather", "matchTextHtml": "<p>Bot token from @BotFather</p>", "correct": true},
+        {"id": "q5_c", "text": "Discord", "textHtml": "<p>Discord</p>", "matchText": "Bot token from Developer Portal", "matchTextHtml": "<p>Bot token from Developer Portal</p>", "correct": true},
+        {"id": "q5_d", "text": "Slack", "textHtml": "<p>Slack</p>", "matchText": "Bot token + App token (Socket Mode)", "matchTextHtml": "<p>Bot token + App token (Socket Mode)</p>", "correct": true}
+      ],
+      "feedback": "WhatsApp uses QR code pairing (Baileys web). Telegram uses a bot token from @BotFather. Discord uses a bot token from the Developer Portal. Slack requires two tokens: a Bot User OAuth Token and an App-Level Token for Socket Mode.",
+      "feedbackHtml": "<p>WhatsApp uses QR code pairing. Telegram uses a bot token from @BotFather. Discord uses a bot token from the Developer Portal. Slack requires two tokens for Socket Mode.</p>"
+    },
+    {
+      "id": "q6",
+      "questionNumber": 6,
+      "type": "MULTIPLE_CHOICE",
+      "question": "What config option isolates conversations so the same person on WhatsApp and Telegram gets separate sessions?",
+      "questionHtml": "<p>What config option isolates conversations so the same person on WhatsApp and Telegram gets separate sessions?</p>",
+      "answers": [
+        {"id": "q6_a", "text": "session.dmScope: \"per-channel-peer\"", "textHtml": "<p><code>session.dmScope: \"per-channel-peer\"</code></p>", "correct": true},
+        {"id": "q6_b", "text": "session.isolateChannels: true", "textHtml": "<p><code>session.isolateChannels: true</code></p>", "correct": false},
+        {"id": "q6_c", "text": "channels.defaults.isolate: true", "textHtml": "<p><code>channels.defaults.isolate: true</code></p>", "correct": false},
+        {"id": "q6_d", "text": "agents.defaults.perChannel: true", "textHtml": "<p><code>agents.defaults.perChannel: true</code></p>", "correct": false}
+      ],
+      "feedback": "session.dmScope: \"per-channel-peer\" isolates DM sessions per channel + sender. The default \"main\" shares all DMs in one session. Use \"per-peer\" to share across channels but isolate per person.",
+      "feedbackHtml": "<p><code>session.dmScope: \"per-channel-peer\"</code> isolates DM sessions per channel + sender. The default <code>\"main\"</code> shares all DMs. Use <code>\"per-peer\"</code> to share across channels but isolate per person.</p>"
+    }
+  ]
+}
